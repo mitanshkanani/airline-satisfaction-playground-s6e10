@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_24/2320037751.py", line 43, in safe
+    fn(); tick(f"{tag}: +{len(OOF) - n0}")
+    ~~^^
+  File "/tmp/ipykernel_24/141855920.py", line 80, in l_m7b
+    assert hits, "7B output not attached (fine for v1)"
+           ^^^^
+AssertionError: 7B output not attached (fine for v1)

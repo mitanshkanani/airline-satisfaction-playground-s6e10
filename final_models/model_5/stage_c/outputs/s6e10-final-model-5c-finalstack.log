@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":9.611052218,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.611119072,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.611126438,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.611130803,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.438272961,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.438318146,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.438324388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.438328645,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.467957372,"data":"train (699635, 23) test (299844, 22) | folds verified\n"}
+,{"stream_name":"stdout","time":20.094779296,"data":"ours: ['our_xgb_m1', 'our_realmlp_pub', 'our_realmlp_fe', 'our_lgb_m3', 'our_cat_m3', 'our_xgb_bin4096', 'our_xgb_d10', 'our_xgb_tuned']\n"}
+,{"stream_name":"stdout","time":55.839946473,"data":"goodpjw2008 members: 48\n"}
+,{"stream_name":"stdout","time":56.680299162,"data":"/kaggle/input/notebooks/busyaprime/s6e10-route-or-distance-both-lb-0-96169/oof_ours.npz {'lgbm': (699635,), 'lgbm_xt': (699635,), 'cat': (699635,), 'xgb': (699635,), 'realmlp': (699635,), 'test_lgbm': (299844,), 'test_lgbm_xt': (299844,), 'test_cat': (299844,), 'test_xgb': (299844,), 'test_realmlp': (299844,)}\n"}
+,{"stream_name":"stdout","time":57.059472678,"data":"/kaggle/input/notebooks/busyaprime/s6e10-route-or-distance-both-lb-0-96169/oof_stacks.npz {'oof48': (699635,), 'oof52': (699635,), 'oof53': (699635,), 'test53': (299844,)}\n"}
+,{"stream_name":"stdout","time":57.512672022,"data":"busyaprime members added: ['ba_lgbm', 'ba_lgbm_xt', 'ba_cat', 'ba_xgb', 'ba_realmlp']\n"}
+,{"stream_name":"stdout","time":57.791834151,"data":"m5b: ['m5b_xgb_pl', 'm5b_xgb_tuned_f33', 'm5b_realmlp_fe_f33', 'm5b_realmlp_pl', 'm5b_realmlp_fe_f2026']\n"}
+,{"stream_name":"stdout","time":73.720933041,"data":"66 members; non-probability: []\n"}
+,{"stream_name":"stdout","time":73.720976791,"data":"m5b_realmlp_pl          0.961589\n"}
+,{"stream_name":"stdout","time":73.720983153,"data":"gp_realmlp_vb_aux       0.961345\n"}
+,{"stream_name":"stdout","time":73.720987953,"data":"gp_realmlp_vb_aux_s2    0.961316\n"}
+,{"stream_name":"stdout","time":73.720992414,"data":"ba_realmlp              0.961217\n"}
+,{"stream_name":"stdout","time":73.72099678,"data":"gp_realmlp_v4fa         0.961179\n"}
+,{"stream_name":"stdout","time":73.721001229,"data":"m5b_xgb_tuned_f33       0.961177\n"}
+,{"stream_name":"stdout","time":73.721005598,"data":"gp_xgb_auxev            0.961174\n"}
+,{"stream_name":"stdout","time":73.721025101,"data":"m5b_realmlp_fe_f2026    0.961171\n"}
+,{"stream_name":"stdout","time":73.72103161,"data":"gp_realmlp_v4_s2        0.961160\n"}
+,{"stream_name":"stdout","time":73.721036226,"data":"m5b_xgb_pl              0.961160\n"}
+,{"stream_name":"stdout","time":73.721040722,"data":"gp_xgb_auxall           0.961156\n"}
+,{"stream_name":"stdout","time":73.721044989,"data":"gp_lgb_auxall           0.961153\n"}
+,{"stream_name":"stdout","time":73.721049262,"data":"our_xgb_tuned           0.961147\n"}
+,{"stream_name":"stdout","time":73.721053602,"data":"gp_tabpfn_te4           0.961142\n"}
+,{"stream_name":"stdout","time":73.721058202,"data":"gp_realmlp_v4           0.961136\n"}
+,{"stream_name":"stdout","time":73.916613683,"data":"base members: 61 | B2: ['m5b_xgb_tuned_f33', 'm5b_realmlp_fe_f33', 'm5b_realmlp_fe_f2026'] | B1: ['m5b_xgb_pl', 'm5b_realmlp_pl']\n"}
+,{"stream_name":"stdout","time":129.269119781,"data":"base64 (must be ~0.961990): 0.96199\n"}
+,{"stream_name":"stdout","time":181.547132568,"data":"  C_clean: + m5b_xgb_tuned_f33        single 0.961177 gain +0.000004 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":238.692149139,"data":"  C_clean: + m5b_realmlp_fe_f2026     single 0.961171 gain +0.000021 folds up 4/5 -\u003e ACCEPT\n"}
+,{"stream_name":"stdout","time":287.501208961,"data":"  C_clean: + m5b_realmlp_fe_f33       single 0.961082 gain -0.000002 folds up 3/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":287.502446327,"data":"C_clean: CV 0.962011 added ['m5b_realmlp_fe_f2026']\n"}
+,{"stream_name":"stdout","time":352.438783899,"data":"  C_pl: + m5b_realmlp_pl           single 0.961589 gain +0.000142 folds up 5/5 -\u003e ACCEPT\n"}
+,{"stream_name":"stdout","time":415.441504017,"data":"  C_pl: + m5b_xgb_tuned_f33        single 0.961177 gain +0.000002 folds up 3/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":483.407115216,"data":"  C_pl: + m5b_realmlp_fe_f2026     single 0.961171 gain +0.000008 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":546.52504706,"data":"  C_pl: + m5b_xgb_pl               single 0.961160 gain -0.000002 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":606.835222147,"data":"  C_pl: + m5b_realmlp_fe_f33       single 0.961082 gain -0.000004 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":606.838326451,"data":"C_pl: CV 0.962132 added ['m5b_realmlp_pl']\n"}
+,{"stream_name":"stdout","time":673.457197561,"data":"C_all5 (all forced): 0.96214\n"}
+,{"stream_name":"stdout","time":680.572417391,"data":"total 665 s\n"}
+,{"stream_name":"stderr","time":684.373262646,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":684.373297398,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":684.603058697,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":684.603243862,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":685.702678032,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":685.809912378,"data":"[NbConvertApp] Writing 21442 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":689.296078267,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":690.033244325,"data":"[NbConvertApp] Writing 339041 bytes to __results__.html\n"}
+]

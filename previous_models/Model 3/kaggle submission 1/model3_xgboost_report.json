@@ -1,0 +1,71 @@
+{
+  "model": "3_xgboost",
+  "params": {
+    "n_estimators": 5046,
+    "learning_rate": 0.02,
+    "max_depth": 8,
+    "min_child_weight": 5,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0
+  },
+  "device": "cuda",
+  "oof_auc": 0.9586960128084165,
+  "oof_logloss": 0.22725703234426706,
+  "oof_accuracy": 0.9263401630850372,
+  "folds": [
+    {
+      "name": "fold 0",
+      "auc": 0.9588353297362079,
+      "log_loss": 0.22719700596954862,
+      "accuracy": 0.9262472574985529,
+      "fold": 0,
+      "best_iter": 1682,
+      "secs": 19.2
+    },
+    {
+      "name": "fold 1",
+      "auc": 0.9575917815208581,
+      "log_loss": 0.23005686964569969,
+      "accuracy": 0.9255540388917078,
+      "fold": 1,
+      "best_iter": 1206,
+      "secs": 15.4
+    },
+    {
+      "name": "fold 2",
+      "auc": 0.959469495558158,
+      "log_loss": 0.22495213869635253,
+      "accuracy": 0.927705160548,
+      "fold": 2,
+      "best_iter": 1398,
+      "secs": 16.9
+    },
+    {
+      "name": "fold 3",
+      "auc": 0.9586701336122001,
+      "log_loss": 0.22683873915418382,
+      "accuracy": 0.9262758438328557,
+      "fold": 3,
+      "best_iter": 1402,
+      "secs": 16.9
+    },
+    {
+      "name": "fold 4",
+      "auc": 0.9589222139614945,
+      "log_loss": 0.22724040825555122,
+      "accuracy": 0.9259185146540696,
+      "fold": 4,
+      "best_iter": 1266,
+      "secs": 15.7
+    }
+  ],
+  "best_iters": [
+    1682,
+    1206,
+    1398,
+    1402,
+    1266
+  ]
+}

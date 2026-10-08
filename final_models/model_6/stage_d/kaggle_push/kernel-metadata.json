@@ -1,0 +1,30 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-6d-finalstack",
+  "title": "S6E10 Final Model 6D FinalStack",
+  "code_file": "Final_Model_6D_FinalStack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": ["playground-series-s6e10"],
+  "dataset_sources": [
+    "mitanshkanani/s6e10-final-model-outputs",
+    "kratosyan/s6e10-busyaprime-five-members-oof",
+    "arhancanli12/s6e10-oof-test-predictions",
+    "megayak/s6e10-oof-library",
+    "dariushafshar/s6e10-golem-oof-library",
+    "sachith7/s6e10-stack-oof-predictions"
+  ],
+  "kernel_sources": [
+    "megayak/s6e10-honest-oof-stack",
+    "thisray/s6e10-xgb-realmlp-catboost-lb-0-96123",
+    "hemingweb/s6e10-exp01-tabpfn35-full-context",
+    "mitudru/s6e10-analysis-first-equality-blocks-stack",
+    "samanyu1808/s6e10-tabpfn-seeds",
+    "goodpjw2008/s6e10-tabpfn-route-categories-lb-0-96160",
+    "samanyu1808/s6e10-tabpfn-route-og",
+    "wangxintong111/s6e10-catboost-rating-crosses-cv-0-96080",
+    "wangxintong111/s6e10-lightgbm-context-stats-cv-0-96065"
+  ]
+}

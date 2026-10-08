@@ -1,0 +1,13 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-5c-finalstack",
+  "title": "S6E10 Final Model 5C FinalStack",
+  "code_file": "Final_Model_5C_FinalStack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": ["playground-series-s6e10"],
+  "dataset_sources": ["mitanshkanani/s6e10-final-model-outputs"],
+  "kernel_sources": ["goodpjw2008/s6e10-tabpfn-route-categories-lb-0-96160", "busyaprime/s6e10-route-or-distance-both-lb-0-96169"]
+}

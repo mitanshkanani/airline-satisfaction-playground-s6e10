@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/150233365.py", line 42, in run_cv
+    predict = fit_fn(Xa, y[a], Xb, y[b])
+  File "/tmp/ipykernel_23/1938151199.py", line 7, in fit
+    m.fit(Xa.iloc[sel], ya[sel], X_val=Xb, y_val=yb, cat_col_names=nn_cats)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pytabkit/models/sklearn/sklearn_base.py", line 434, in fit
+    self.cv_alg_interface_.fit(ds=ds, idxs_list=idxs_list, interface_resources=interface_resources,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                               logger=logger, tmp_folders=tmp_folders, name=self.__class__.__name__)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pytabkit/models/alg_interfaces/sub_split_interfaces.py", line 81, in fit
+    hyper_results = self.sub_split_interfaces[i].fit(ds, sub_split_idxs, interface_resources, logger,
+                                                     [sub_tmp_folder], name=name)
+  File "/usr/local/lib/python3.13/dist-packages/pytabkit/models/alg_interfaces/tabr_interface.py", line 211, in fit
+    from skorch.dataset import Dataset
+ModuleNotFoundError: No module named 'skorch'

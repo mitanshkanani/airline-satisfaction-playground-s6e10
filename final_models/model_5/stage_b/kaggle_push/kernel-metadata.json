@@ -1,0 +1,13 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-5b-members",
+  "title": "S6E10 Final Model 5B Members",
+  "code_file": "Final_Model_5B_Members.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": ["playground-series-s6e10"],
+  "dataset_sources": ["teejmahal20/airline-passenger-satisfaction", "mitanshkanani/s6e10-final-model-outputs"],
+  "kernel_sources": []
+}

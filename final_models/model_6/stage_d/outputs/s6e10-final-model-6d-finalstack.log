@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":9.59101202,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.591163061,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.591170138,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.591173426,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.391045847000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.39108157,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.391093461,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.391096595,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.052862183,"data":"goodpjw                      +48 members\n"}
+,{"stream_name":"stdout","time":37.04832334,"data":"megayak                      +11 members\n"}
+,{"stream_name":"stdout","time":38.073161024,"data":"golem                        +14 members\n"}
+,{"stream_name":"stdout","time":38.380637794,"data":"arhancanli12                 +4 members\n"}
+,{"stream_name":"stdout","time":39.983375252,"data":"sachith7                     +22 members\n"}
+,{"stream_name":"stdout","time":42.22017107,"data":"tabpfn_outputs               +3 members\n"}
+,{"stream_name":"stdout","time":42.794315374,"data":"mitudru                      +7 members\n"}
+,{"stream_name":"stdout","time":43.183614482,"data":"wangxintong111               +2 members\n"}
+,{"stream_name":"stdout","time":46.060445278,"data":"thisray_honest               +7 members\n"}
+,{"stream_name":"stdout","time":46.341682627,"data":"busyaprime                   +5 members\n"}
+,{"stream_name":"stdout","time":46.664290198,"data":"ours                         +9 members\n"}
+,{"stream_name":"stdout","time":46.665235081,"data":"132 members | {'goodpjw P8': 48, 'sachith7': 22, 'golem': 14, 'megayak': 11, 'ours': 9, 'mitudru': 7, 'busyaprime': 5, 'arhancanli12': 4, 'megayak honest': 4, 'TabPFN outputs': 3, 'thisray': 3, 'wangxintong111': 2} | skipped: []\n"}
+,{"stream_name":"stdout","time":46.856888265,"data":"6A members: 131 | loaded: 131 | missing: []\n"}
+,{"stream_name":"stdout","time":73.287298831,"data":"{'m6_xgb_tuned_k10': 0.961282, 'm6_cat_k10': 0.961102, 'm6_realmlp_fe_k10_s0': 0.961249, 'm6_realmlp_fe_k10_s1': 0.961247, 'm6_realmlp_pub_k10': 0.960888, 'm6_xgb_knn_k10': 0.961294, 'm6_tabm_fe_k10_s0': 0.960098}\n"}
+,{"stream_name":"stdout","time":92.122601423,"data":"base_6A n=131 CV 0.962055 (6A reported ~0.962055)\n"}
+,{"stream_name":"stdout","time":109.023390544,"data":"  + m6_xgb_knn_k10             single 0.961294 gain +0.000013 folds up 4/5 -\u003e ACCEPT\n"}
+,{"stream_name":"stdout","time":126.154934022,"data":"  + m6_xgb_tuned_k10           single 0.961282 gain +0.000001 folds up 5/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":143.430668586,"data":"  + m6_realmlp_fe_k10_s0       single 0.961249 gain -0.000002 folds up 1/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":160.460993409,"data":"  + m6_realmlp_fe_k10_s1       single 0.961247 gain -0.000001 folds up 3/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":177.455615244,"data":"  + m6_cat_k10                 single 0.961102 gain -0.000000 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":194.555100361,"data":"  + m6_realmlp_pub_k10         single 0.960888 gain -0.000001 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":211.54106117,"data":"  + m6_tabm_fe_k10_s0          single 0.960098 gain -0.000002 folds up 2/5 -\u003e reject\n"}
+,{"stream_name":"stdout","time":211.738293579,"data":"accepted: ['m6_xgb_knn_k10']\n"}
+,{"stream_name":"stdout","time":229.479119362,"data":"lever_b    CV 0.962059 (+0.000004 vs base)\n"}
+,{"stream_name":"stdout","time":246.690740174,"data":"lever_c    CV 0.962067 (+0.000012 vs base)\n"}
+,{"stream_name":"stdout","time":265.221274305,"data":"all_new    CV 0.962063 (+0.000008 vs base)\n"}
+,{"stream_name":"stdout","time":282.531000272,"data":"final C=1.0: CV 0.962060 folds [0.96275, 0.96156, 0.96179, 0.96195, 0.96226]\n"}
+,{"stream_name":"stdout","time":299.391386421,"data":"final C=0.1: CV 0.962062 folds [0.96275, 0.96157, 0.96179, 0.96195, 0.96226]\n"}
+,{"stream_name":"stdout","time":316.364655349,"data":"final C=0.02: CV 0.962068 folds [0.96275, 0.96158, 0.9618, 0.96196, 0.96227]\n"}
+,{"stream_name":"stdout","time":316.365940578,"data":"final: final_C0.02 0.962068\n"}
+,{"stream_name":"stdout","time":349.963306864,"data":"total 335 s\n"}
+,{"stream_name":"stderr","time":353.800738162,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":353.800775244,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":354.01703518,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":354.017096141,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":355.030435102,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":355.128186761,"data":"[NbConvertApp] Writing 22690 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":358.404982015,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":359.140571746,"data":"[NbConvertApp] Writing 366561 bytes to __results__.html\n"}
+]

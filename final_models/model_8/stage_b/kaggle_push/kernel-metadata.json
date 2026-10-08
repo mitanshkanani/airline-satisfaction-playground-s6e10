@@ -1,0 +1,34 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-8b-stack",
+  "title": "S6E10 Final Model 8B Stack",
+  "code_file": "Final_Model_8B_Stack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [
+    "mitanshkanani/s6e10-final-model-outputs",
+    "cdeotte/s6e10-124-public-oof-and-test-predictions",
+    "cdeotte/s6e10-tfm-oof-and-test-predictions",
+    "amanatar/s6e10-forge-own-pairs",
+    "abdullahsafwan333/oof-dataset",
+    "sadamtorres/ps-s6e10-airline-satisfaction-artifacts",
+    "najiama/s6e10-oof",
+    "sachith7/s6e10-stack-oof-predictions"
+  ],
+  "kernel_sources": [
+    "goodpjw2008/s6e10-tabpfn-route-categories-lb-0-96160",
+    "busyaprime/s6e10-route-or-distance-both-lb-0-96169",
+    "yekenot/ps-s6-e10-realmlp-pytabkit",
+    "hermengardo/single-catboost-eda-ps6e10",
+    "denpugovkin/s6e10-numeric-keys-catboost-ctr",
+    "kratosyan/s6e10-xgboost-realmlp-route-id-teacher",
+    "amanatar/s6e10-the-original-prior-stack-v5",
+    "kagankoral/s6e10-encodings-catboost-realmlp-lb-0-961",
+    "mitanshkanani/s6e10-final-model-8a-tabicl"
+  ]
+}

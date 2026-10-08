@@ -1,0 +1,22 @@
+{
+  "model": "Model 1 -- LightGBM",
+  "seed": 42,
+  "n_splits": 5,
+  "fold_spec": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "zero_mode": "nan",
+  "n_features": 45,
+  "params": {
+    "num_leaves": 127,
+    "min_child_samples": 50,
+    "learning_rate": 0.02,
+    "n_estimators": 4000
+  },
+  "best_iter_mean": 873.4,
+  "oof_auc": 0.9589539876979698,
+  "oof_logloss": 0.22648488912634154,
+  "oof_accuracy": 0.9264587963723941,
+  "fold_auc_std": 0.0006887972202513097,
+  "fold_logloss_std": 0.0018098297147374751,
+  "device": "cpu",
+  "runtime_sec": 593.8
+}

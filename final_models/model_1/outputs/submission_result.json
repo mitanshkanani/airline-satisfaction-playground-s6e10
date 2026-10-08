@@ -1,0 +1,4 @@
+{"file": "outputs/submission.csv (Kaggle ref 56870356)", "submitted_at": "2026-10-06 04:36:23", "public_score": 0.96084,
+ "rank_before": 519, "teams_before": 860, "rank_after": 279, "teams_after": 860,
+ "top1_at_submit": 0.96177, "top10_at_submit": 0.96172,
+ "lb_comment": "The leaderboard is very compressed at the top: the top 10 sit between 0.96172 and 0.96177, and 278 teams are ahead of us. That is a gap of 0.00093 AUC, about 3x the public-leaderboard wobble. So the next step is not a new trick but the stacking work the leaders use: a stronger, differently-wrong second model (RealMLP) and a logistic stack, which the best public notebook shows is worth about +0.0003 to +0.0004 on top of a single XGBoost."}

@@ -1,0 +1,31 @@
+# Competition data (downloaded from Kaggle, large)
+data/
+# Guard only: the per-model data/ folders were removed 2026-10-01 (all notebooks read
+# the attached competition CSVs directly). Keeps a stray train_model_N.csv out of git.
+Model */data/
+# Local benchmark artifacts
+research/*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local notebook build + smoke-test scratch (regenerate with build_nb.py)
+Model */_smoke*.py
+Model */_build_notebook.py
+Model */_build_nb.py
+Model */_validate_notebook.py
+Model */_check_features.py
+Model */_test_tail_cells.py
+_smoke_working/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model OOF/test vectors and submission CSVs (large; mirrored on Kaggle dataset
+# mitanshkanani/s6e10-final-model-outputs and in kernel outputs)
+*.npy
+**/outputs/*.csv
+previous_models/**/*.csv

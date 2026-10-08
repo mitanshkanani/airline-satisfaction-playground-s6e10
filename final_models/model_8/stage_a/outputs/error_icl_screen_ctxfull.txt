@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/3158287751.py", line 42, in run_cv
+    predict = fit_fn(Xa, y[a], Xb, y[b])
+  File "/tmp/ipykernel_23/3929847114.py", line 27, in fit
+    m = make_icl(seed, n_est); m.fit(A, yy)
+                               ~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_sklearn/classifier.py", line 526, in fit
+    self._build_kv_cache()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_sklearn/classifier.py", line 550, in _build_kv_cache
+    self.model_.forward_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X_train=X_batch,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        inference_config=self.inference_config_,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/tabicl.py", line 782, in forward_with_cache
+    out = self.icl_predictor.forward_with_cache(
+        representations,
+    ...<7 lines>...
+        mgr_config=inference_config.ICL_CONFIG,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/learning.py", line 814, in forward_with_cache
+    out = self.inference_mgr(
+        self._icl_predictions_with_cache,
+    ...<8 lines>...
+        ),
+    )
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/inference.py", line 1347, in __call__
+    out = self._run_forward(forward_fn, self._prepare_inputs(inputs))
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/inference.py", line 1231, in _run_forward
+    return forward_fn(**inputs)
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/learning.py", line 723, in _icl_predictions_with_cache
+    src = self.tf_icl.forward_with_cache(
+        R,
+    ...<3 lines>...
+        store_cache=store_cache,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/encoders.py", line 204, in forward_with_cache
+    out, k_proj, v_proj = block(q=out, train_size=train_size, rope=self.rope, need_kv=True)
+                          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/layers.py", line 472, in forward
+    x = x + self._ff_block(self.norm2(x))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/tabicl/_model/layers.py", line 524, in _ff_block
+    x = self.linear2(self.dropout(self.activation(self.linear1(x))))
+                                  ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.07 GiB. GPU 0 has a total capacity of 14.56 GiB of which 634.81 MiB is free. Including non-PyTorch memory, this process has 13.90 GiB memory in use. Of the allocated memory 13.07 GiB is allocated by PyTorch, and 684.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
