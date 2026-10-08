@@ -1,4 +1,5 @@
 ref,fileName,date,description,status,publicScore,privateScore
+56935532,submission_best.csv,2026-10-08 04:58:55.363000,"Final Model 9 | 8B stack + FM/FFM/DeepFM all-categorical members (225), LR C0.001 + 0.1 XGB-meta | CV 0.962165",SubmissionStatus.COMPLETE,0.96179,
 56912608,submission_best.csv,2026-10-07 13:54:59.397000,"Final Model 8B | 7A + own TabICL v2 members (222), LR C0.003 + 0.2 XGB-ctx | CV 0.962182",SubmissionStatus.COMPLETE,0.96179,
 56909485,submission_best.csv,2026-10-07 11:33:48.747000,"Final Model 7A2 | 7A + 7B original-neighbour members (222), LR C0.003 + 0.2 XGB-ctx | CV 0.962178",SubmissionStatus.COMPLETE,0.9618,
 56908468,submission_lr.csv,2026-10-07 10:41:10.570000,"Final Model 7A-LR | whole-board stack 220 members, pure LR C0.003 | CV 0.962174",SubmissionStatus.COMPLETE,0.96182,

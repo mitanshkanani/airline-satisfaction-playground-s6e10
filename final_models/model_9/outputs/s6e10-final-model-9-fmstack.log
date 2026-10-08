@@ -1,0 +1,242 @@
+[{"stream_name":"stderr","time":7.451427041,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.451497882,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.451504111,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.451508207,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.07883279,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.078864174,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.078867781,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.078870401,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.05482062,"data":"[     3s] train 699,635 | test 299,844 | folds verified\n"}
+,{"stream_name":"stdout","time":28.863363461,"data":"[    17s] FM view: 22 fields, 3365 category values, device cuda\n"}
+,{"stream_name":"stdout","time":47.32661768,"data":"[    36s]   fm_k16 fold 0: AUC 0.957688  [(0, 0, np.float64(0.956942), 12), (0, 1, np.float64(0.958048), 10)]\n"}
+,{"stream_name":"stdout","time":57.079062503,"data":"[    45s]   fm_k16 fold 1: AUC 0.956368  [(1, 0, np.float64(0.957984), 9), (1, 1, np.float64(0.957555), 9)]\n"}
+,{"stream_name":"stdout","time":66.945702074,"data":"[    55s]   fm_k16 fold 2: AUC 0.958281  [(2, 0, np.float64(0.955549), 9), (2, 1, np.float64(0.955436), 9)]\n"}
+,{"stream_name":"stdout","time":78.311737844,"data":"[    67s]   fm_k16 fold 3: AUC 0.957907  [(3, 0, np.float64(0.956534), 11), (3, 1, np.float64(0.956617), 10)]\n"}
+,{"stream_name":"stdout","time":90.547479677,"data":"[    79s]   fm_k16 fold 4: AUC 0.957454  [(4, 0, np.float64(0.957078), 11), (4, 1, np.float64(0.959361), 12)]\n"}
+,{"stream_name":"stdout","time":90.705318984,"data":"[    79s] fm_k16: OOF AUC 0.957511\n"}
+,{"stream_name":"stdout","time":99.55122656,"data":"[    88s]   ffm_k6 fold 0: AUC 0.958557  [(0, 0, np.float64(0.957466), 5), (0, 1, np.float64(0.959541), 5)]\n"}
+,{"stream_name":"stdout","time":108.394418596,"data":"[    97s]   ffm_k6 fold 1: AUC 0.957445  [(1, 0, np.float64(0.958988), 5), (1, 1, np.float64(0.958457), 5)]\n"}
+,{"stream_name":"stdout","time":117.263036779,"data":"[   106s]   ffm_k6 fold 2: AUC 0.959388  [(2, 0, np.float64(0.956567), 5), (2, 1, np.float64(0.956983), 5)]\n"}
+,{"stream_name":"stdout","time":126.155553388,"data":"[   114s]   ffm_k6 fold 3: AUC 0.958727  [(3, 0, np.float64(0.957159), 5), (3, 1, np.float64(0.957949), 5)]\n"}
+,{"stream_name":"stdout","time":135.080475042,"data":"[   123s]   ffm_k6 fold 4: AUC 0.958493  [(4, 0, np.float64(0.958111), 5), (4, 1, np.float64(0.960013), 5)]\n"}
+,{"stream_name":"stdout","time":135.236903122,"data":"[   124s] ffm_k6: OOF AUC 0.958495\n"}
+,{"stream_name":"stdout","time":144.749418657,"data":"[   133s]   deepfm_k16 fold 0: AUC 0.959784  [(0, 0, np.float64(0.958683), 6), (0, 1, np.float64(0.959712), 6)]\n"}
+,{"stream_name":"stdout","time":156.045010165,"data":"[   144s]   deepfm_k16 fold 1: AUC 0.958799  [(1, 0, np.float64(0.959914), 9), (1, 1, np.float64(0.959648), 6)]\n"}
+,{"stream_name":"stdout","time":166.169568914,"data":"[   154s]   deepfm_k16 fold 2: AUC 0.960568  [(2, 0, np.float64(0.957679), 7), (2, 1, np.float64(0.958458), 6)]\n"}
+,{"stream_name":"stdout","time":175.301808163,"data":"[   164s]   deepfm_k16 fold 3: AUC 0.960144  [(3, 0, np.float64(0.958693), 7), (3, 1, np.float64(0.95903), 5)]\n"}
+,{"stream_name":"stdout","time":184.528434794,"data":"[   173s]   deepfm_k16 fold 4: AUC 0.959657  [(4, 0, np.float64(0.958744), 5), (4, 1, np.float64(0.961192), 7)]\n"}
+,{"stream_name":"stdout","time":184.692443452,"data":"[   173s] deepfm_k16: OOF AUC 0.959759\n"}
+,{"stream_name":"stdout","time":193.221494252,"data":"[   182s] cdeotte124: +124\n"}
+,{"stream_name":"stdout","time":194.124414762,"data":"[   182s] cdeotte_tfm: +11\n"}
+,{"stream_name":"stdout","time":194.379561917,"data":"[   183s] forge: +6\n"}
+,{"stream_name":"stdout","time":212.589780948,"data":"[   201s] goodpjw_live: +48\n"}
+,{"stream_name":"stdout","time":214.687686687,"data":"[   203s] sachith7_live: +23\n"}
+,{"stream_name":"stdout","time":216.877661533,"data":"[   205s] abdullah: +5\n"}
+,{"stream_name":"stdout","time":217.002156266,"data":"[   205s] kratosyan10f: +2\n"}
+,{"stream_name":"stdout","time":217.104567695,"data":"[   205s] hermengardo: +1\n"}
+,{"stream_name":"stdout","time":218.791306569,"data":"[   207s] denpugovkin: SKIPPED (AssertionError(0))\n"}
+,{"stream_name":"stdout","time":219.411428456,"data":"[   208s] yekenot: +1\n"}
+,{"stream_name":"stdout","time":221.726595009,"data":"[   210s] sadamtorres: +40\n"}
+,{"stream_name":"stdout","time":222.136756865,"data":"[   210s] amanatar_v5: +5\n"}
+,{"stream_name":"stdout","time":223.40618281,"data":"[   212s] kagankoral: +5\n"}
+,{"stream_name":"stdout","time":224.430416851,"data":"[   213s] stacklevel: +3\n"}
+,{"stream_name":"stdout","time":224.962196103,"data":"[   213s] ours: +18\n"}
+,{"stream_name":"stdout","time":225.110941389,"data":"[   213s] m8a: +2\n"}
+,{"stream_name":"stdout","time":225.129348851,"data":"[   213s] m9fm: +3\n"}
+,{"stream_name":"stdout","time":225.97078982,"data":"[   214s] najiama_new: +2\n"}
+,{"stream_name":"stdout","time":225.971699265,"data":"[   214s] 299 raw members | {'cdeotte124': 124, 'goodpjw live': 48, 'sadamtorres': 38, 'sachith7 live': 23, 'ours': 18, 'cdeotte tfm': 11, 'forge': 6, 'abdullah': 5, 'amanatar v5': 5, 'kagankoral': 5, 'm9 fm': 3, 'stacklevel': 3, 'kratosyan10f': 2, 'orig teacher': 2, 'm8a tabicl': 2, 'najiama new': 2, 'yekenot': 1, 'hermengardo': 1}\n"}
+,{"stream_name":"stdout","time":284.764989322,"data":"dropped by sanity: {'c124_nj_01': 'test corr 0.872', 'nj_02': 'test corr 0.871', 'nj_03': 'test corr 0.871', 'nj_01': 'test corr 0.872'}\n"}
+,{"stream_name":"stdout","time":286.435599564,"data":"duplicates removed: 70\n"}
+,{"stream_name":"stdout","time":288.190109056,"data":"225 members after cleaning | {'cdeotte124': 123, 'sadamtorres': 38, 'ours': 18, 'cdeotte tfm': 11, 'forge': 6, 'amanatar v5': 5, 'kagankoral': 5, 'abdullah': 5, 'm9 fm': 3, 'm8a tabicl': 2, 'orig teacher': 2, 'kratosyan10f': 2, 'sachith7 live': 1, 'yekenot': 1, 'hermengardo': 1, 'stacklevel': 1, 'najiama new': 1}\n"}
+,{"stream_name":"stdout","time":288.190140993,"data":"                   member      source  oof_auc\n"}
+,{"stream_name":"stdout","time":288.190145247,"data":"                    nj_04 najiama new 0.962082\n"}
+,{"stream_name":"stdout","time":288.190148474,"data":"               bp_stack53  stacklevel 0.961989\n"}
+,{"stream_name":"stdout","time":288.190151709,"data":"        ab_tabpfn_catfd10    abdullah 0.961596\n"}
+,{"stream_name":"stdout","time":288.190154861,"data":" c124_sa_rmlp_v4aux_k10s2  cdeotte124 0.961413\n"}
+,{"stream_name":"stdout","time":288.190158434,"data":"   c124_sa_rmlp_v4aux_k10  cdeotte124 0.961398\n"}
+,{"stream_name":"stdout","time":288.190161523,"data":"                ab_cat_v3    abdullah 0.961396\n"}
+,{"stream_name":"stdout","time":288.190164555,"data":"       c124_sa_rmlp_B_k10  cdeotte124 0.961378\n"}
+,{"stream_name":"stdout","time":288.190167653,"data":"                ab_xgb_v3    abdullah 0.961377\n"}
+,{"stream_name":"stdout","time":288.190178628,"data":"         ab_tabpfn_te_cnt    abdullah 0.961376\n"}
+,{"stream_name":"stdout","time":288.190181228,"data":"   c124_gp_realmlp_vb_aux  cdeotte124 0.961345\n"}
+,{"stream_name":"stdout","time":288.190183543,"data":"c124_gp_realmlp_vb_aux_s2  cdeotte124 0.961316\n"}
+,{"stream_name":"stdout","time":288.190185928,"data":"     c124_mi_realmlp_lean  cdeotte124 0.961307\n"}
+,{"stream_name":"stdout","time":288.190188229,"data":"          our_xgb_knn_k10        ours 0.961294\n"}
+,{"stream_name":"stdout","time":288.190190525,"data":"           c124_mi_xgb_d5  cdeotte124 0.961288\n"}
+,{"stream_name":"stdout","time":288.190193171,"data":"        our_xgb_tuned_k10        ours 0.961282\n"}
+,{"stream_name":"stdout","time":288.190195554,"data":"[   277s] matrix ready\n"}
+,{"stream_name":"stdout","time":307.921133887,"data":"[2026-10-08 04:42:33.042] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":311.570781977,"data":"[2026-10-08 04:42:36.692] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":315.862955815,"data":"[   304s] lr_C0.0003                   nested CV 0.962133  folds [0.962788, 0.961639, 0.961839, 0.962044, 0.962356]\n"}
+,{"stream_name":"stdout","time":320.074849565,"data":"[2026-10-08 04:42:45.193] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":323.351901021,"data":"[2026-10-08 04:42:48.473] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":327.650925762,"data":"[2026-10-08 04:42:52.772] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":336.18269417,"data":"[2026-10-08 04:43:01.304] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":336.494017504,"data":"[   325s] lr_C0.001                    nested CV 0.962163  folds [0.962826, 0.961669, 0.96187, 0.962098, 0.962356]\n"}
+,{"stream_name":"stdout","time":343.010851493,"data":"[2026-10-08 04:43:08.132] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":346.752032676,"data":"[2026-10-08 04:43:11.873] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":350.264255843,"data":"[2026-10-08 04:43:15.381] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":354.9906074,"data":"[2026-10-08 04:43:20.112] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":359.146018436,"data":"[2026-10-08 04:43:24.267] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":359.445778661,"data":"[   348s] lr_C0.003                    nested CV 0.962162  folds [0.96282, 0.96167, 0.961876, 0.962106, 0.962344]\n"}
+,{"stream_name":"stdout","time":367.708413369,"data":"[2026-10-08 04:43:32.830] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":375.761280042,"data":"[2026-10-08 04:43:40.882] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":379.506298931,"data":"[2026-10-08 04:43:44.628] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":384.880652707,"data":"[2026-10-08 04:43:49.998] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":385.185877824,"data":"[   374s] lr_C0.01                     nested CV 0.962146  folds [0.962833, 0.961637, 0.961839, 0.962087, 0.962337]\n"}
+,{"stream_name":"stdout","time":397.870750536,"data":"[2026-10-08 04:44:02.992] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":407.094648476,"data":"[2026-10-08 04:44:12.216] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":409.946670838,"data":"[2026-10-08 04:44:15.068] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":410.243814466,"data":"[   399s] lr_C0.03                     nested CV 0.962137  folds [0.96283, 0.961635, 0.961853, 0.962088, 0.962288]\n"}
+,{"stream_name":"stdout","time":413.917114995,"data":"[2026-10-08 04:44:19.038] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":420.743534912,"data":"[2026-10-08 04:44:25.861] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":430.325124649,"data":"[2026-10-08 04:44:35.446] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":437.797027472,"data":"[2026-10-08 04:44:42.918] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":438.084813837,"data":"[   426s] lr_C0.1                      nested CV 0.962151  folds [0.962813, 0.961616, 0.961837, 0.962095, 0.962404]\n"}
+,{"stream_name":"stdout","time":443.096512514,"data":"[2026-10-08 04:44:48.218] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":448.095281556,"data":"[2026-10-08 04:44:53.216] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":452.133571655,"data":"[2026-10-08 04:44:57.251] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":464.237392504,"data":"[2026-10-08 04:45:09.358] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":469.310540758,"data":"[2026-10-08 04:45:14.432] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":469.612709159,"data":"[   458s] lr_C1.0                      nested CV 0.962134  folds [0.962804, 0.961576, 0.961835, 0.962169, 0.962294]\n"}
+,{"stream_name":"stdout","time":473.33643416,"data":"best C = 0.001 | CV 0.962163 | engine cuml\n"}
+,{"stream_name":"stdout","time":473.336469751,"data":"                  member        source  oof_auc   lr_coef\n"}
+,{"stream_name":"stdout","time":473.336478835,"data":"       ab_tabpfn_catfd10      abdullah 0.961596  0.130279\n"}
+,{"stream_name":"stdout","time":473.336482082,"data":"               tfm_tabfm   cdeotte tfm 0.958871  0.127439\n"}
+,{"stream_name":"stdout","time":473.336485212,"data":"                   nj_04   najiama new 0.962082  0.112392\n"}
+,{"stream_name":"stdout","time":473.336488171,"data":"              tfm_limix2   cdeotte tfm 0.958474  0.094985\n"}
+,{"stream_name":"stdout","time":473.336491134,"data":"         our_xgb_knn_k10          ours 0.961294  0.067532\n"}
+,{"stream_name":"stdout","time":473.336493909,"data":"             tfm_causilo   cdeotte tfm 0.958275 -0.063855\n"}
+,{"stream_name":"stdout","time":473.336509209,"data":"    our_realmlp_fe_f2026          ours 0.961171  0.057190\n"}
+,{"stream_name":"stdout","time":473.336511596,"data":"        fg_forge_realmlp         forge 0.961220  0.056342\n"}
+,{"stream_name":"stdout","time":473.336513745,"data":"               ab_xgb_v3      abdullah 0.961377  0.054189\n"}
+,{"stream_name":"stdout","time":473.336515882,"data":"         c124_bp_realmlp    cdeotte124 0.961216  0.053617\n"}
+,{"stream_name":"stdout","time":473.336518317,"data":"                  hg_cat   hermengardo 0.960201  0.053149\n"}
+,{"stream_name":"stdout","time":473.336520551,"data":"  c124_gp_realmlp_pub_s1    cdeotte124 0.960718 -0.050066\n"}
+,{"stream_name":"stdout","time":473.336522734,"data":"        am_lgbm_champion   amanatar v5 0.958668 -0.048136\n"}
+,{"stream_name":"stdout","time":473.336524871,"data":"               ab_cat_v3      abdullah 0.961396  0.044868\n"}
+,{"stream_name":"stdout","time":473.336527026,"data":"           ab_tabpfn_raw      abdullah 0.960872  0.044770\n"}
+,{"stream_name":"stdout","time":473.33652924,"data":"              tfm_mitra2   cdeotte tfm 0.957075 -0.043545\n"}
+,{"stream_name":"stdout","time":473.336531375,"data":"  c124_gp_realmlp_pub_s2    cdeotte124 0.960757 -0.042376\n"}
+,{"stream_name":"stdout","time":473.336533508,"data":"         sa_xgb_A_auxall sachith7 live 0.960916 -0.039990\n"}
+,{"stream_name":"stdout","time":473.336535662,"data":"              bp_stack53    stacklevel 0.961989  0.038902\n"}
+,{"stream_name":"stdout","time":473.336537914,"data":"c124_sa_rmlp_raw_aux_k10    cdeotte124 0.961252  0.037304\n"}
+,{"stream_name":"stdout","time":475.052530295,"data":"[2026-10-08 04:45:20.174] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":476.720468629,"data":"[2026-10-08 04:45:21.842] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":478.050746233,"data":"[2026-10-08 04:45:23.172] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":479.4389284,"data":"[2026-10-08 04:45:24.560] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":480.998283431,"data":"[2026-10-08 04:45:26.119] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":481.19488209,"data":"[   470s] loso_cdeotte124              nested CV 0.962144  folds [0.962808, 0.961643, 0.96182, 0.96206, 0.962397]\n"}
+,{"stream_name":"stdout","time":488.837182609,"data":"[2026-10-08 04:45:33.954] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":492.254903305,"data":"[2026-10-08 04:45:37.376] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":496.231636062,"data":"[2026-10-08 04:45:41.353] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":500.349242594,"data":"[2026-10-08 04:45:45.470] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":500.633745611,"data":"[   489s] loso_cdeotte tfm             nested CV 0.962142  folds [0.962806, 0.96165, 0.961854, 0.962078, 0.962328]\n"}
+,{"stream_name":"stdout","time":504.238824464,"data":"[2026-10-08 04:45:49.360] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":506.32382542,"data":"[2026-10-08 04:45:51.445] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":509.410787147,"data":"[2026-10-08 04:45:54.532] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":511.986610407,"data":"[2026-10-08 04:45:57.108] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":516.110832141,"data":"[   504s] loso_forge                   nested CV 0.962162  folds [0.962815, 0.961665, 0.961867, 0.962103, 0.962365]\n"}
+,{"stream_name":"stdout","time":521.123509631,"data":"[2026-10-08 04:46:06.238] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":524.010830458,"data":"[2026-10-08 04:46:09.132] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":527.59029979,"data":"[2026-10-08 04:46:12.711] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":529.363780583,"data":"[2026-10-08 04:46:14.485] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":532.179152196,"data":"[2026-10-08 04:46:17.300] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":532.49701577,"data":"[   521s] loso_sachith7 live           nested CV 0.962157  folds [0.962817, 0.961663, 0.961867, 0.962098, 0.962347]\n"}
+,{"stream_name":"stdout","time":537.850883788,"data":"[2026-10-08 04:46:22.972] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":540.936038131,"data":"[2026-10-08 04:46:26.057] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":544.320012321,"data":"[2026-10-08 04:46:29.441] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":546.460124694,"data":"[2026-10-08 04:46:31.581] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":549.326158217,"data":"[2026-10-08 04:46:34.447] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":549.614356396,"data":"[   538s] loso_abdullah                nested CV 0.962125  folds [0.962788, 0.961625, 0.961849, 0.962052, 0.962317]\n"}
+,{"stream_name":"stdout","time":553.549063071,"data":"[2026-10-08 04:46:38.666] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":556.444409281,"data":"[2026-10-08 04:46:41.566] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":558.508775311,"data":"[2026-10-08 04:46:43.630] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":561.352962372,"data":"[2026-10-08 04:46:46.474] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":564.519715533,"data":"[   553s] loso_kratosyan10f            nested CV 0.962162  folds [0.962827, 0.961668, 0.96186, 0.962102, 0.962358]\n"}
+,{"stream_name":"stdout","time":569.20610276,"data":"[2026-10-08 04:46:54.327] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":572.574107299,"data":"[2026-10-08 04:46:57.695] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":575.533058379,"data":"[2026-10-08 04:47:00.654] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":578.489467501,"data":"[2026-10-08 04:47:03.611] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":581.810906904,"data":"[2026-10-08 04:47:06.932] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":582.114240006,"data":"[   570s] loso_hermengardo             nested CV 0.962155  folds [0.962816, 0.961672, 0.961859, 0.962085, 0.96235]\n"}
+,{"stream_name":"stdout","time":585.709685249,"data":"[2026-10-08 04:47:10.826] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":588.573813992,"data":"[2026-10-08 04:47:13.695] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":591.687369103,"data":"[2026-10-08 04:47:16.809] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":594.727896194,"data":"[2026-10-08 04:47:19.849] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":600.466807076,"data":"[2026-10-08 04:47:25.588] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":600.760724278,"data":"[   589s] loso_yekenot                 nested CV 0.962162  folds [0.962821, 0.961673, 0.961867, 0.962096, 0.962356]\n"}
+,{"stream_name":"stdout","time":603.529841865,"data":"[2026-10-08 04:47:28.651] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":605.973652413,"data":"[2026-10-08 04:47:31.095] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":615.86596384,"data":"[2026-10-08 04:47:40.982] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":616.126303146,"data":"[   604s] loso_sadamtorres             nested CV 0.962165  folds [0.962819, 0.961689, 0.961861, 0.962096, 0.962365]\n"}
+,{"stream_name":"stdout","time":620.589802066,"data":"[2026-10-08 04:47:45.711] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":624.722445049,"data":"[2026-10-08 04:47:49.844] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":626.266670468,"data":"[2026-10-08 04:47:51.388] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":630.978047339,"data":"[2026-10-08 04:47:56.099] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":634.230837655,"data":"[   623s] loso_orig teacher            nested CV 0.962159  folds [0.962815, 0.961673, 0.961873, 0.962096, 0.962347]\n"}
+,{"stream_name":"stdout","time":638.192867058,"data":"[2026-10-08 04:48:03.314] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":640.019674133,"data":"[2026-10-08 04:48:05.141] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":642.917810223,"data":"[2026-10-08 04:48:08.039] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":649.712517318,"data":"[2026-10-08 04:48:14.828] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":649.998326481,"data":"[   638s] loso_amanatar v5             nested CV 0.962156  folds [0.962824, 0.961663, 0.961863, 0.962085, 0.962353]\n"}
+,{"stream_name":"stdout","time":653.703852142,"data":"[2026-10-08 04:48:18.825] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":656.524578117,"data":"[2026-10-08 04:48:21.646] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":659.181976849,"data":"[2026-10-08 04:48:24.303] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":665.227933336,"data":"[2026-10-08 04:48:30.349] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":665.529959877,"data":"[   654s] loso_kagankoral              nested CV 0.962160  folds [0.962822, 0.961669, 0.96186, 0.962109, 0.962348]\n"}
+,{"stream_name":"stdout","time":672.281838934,"data":"[2026-10-08 04:48:37.403] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":674.112913149,"data":"[2026-10-08 04:48:39.234] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":676.939097019,"data":"[2026-10-08 04:48:42.061] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":679.75997145,"data":"[2026-10-08 04:48:44.875] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":680.054385313,"data":"[   668s] loso_stacklevel              nested CV 0.962161  folds [0.962825, 0.961672, 0.961858, 0.962097, 0.962358]\n"}
+,{"stream_name":"stdout","time":684.971449742,"data":"[2026-10-08 04:48:50.093] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":691.056778986,"data":"[2026-10-08 04:48:56.178] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":693.917726039,"data":"[2026-10-08 04:48:59.039] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":697.622002883,"data":"[2026-10-08 04:49:02.743] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":697.903887142,"data":"[   686s] loso_ours                    nested CV 0.962152  folds [0.962819, 0.961668, 0.961858, 0.962071, 0.962352]\n"}
+,{"stream_name":"stdout","time":702.342003148,"data":"[2026-10-08 04:49:07.463] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":704.72610788,"data":"[2026-10-08 04:49:09.847] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":706.723976632,"data":"[2026-10-08 04:49:11.845] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":709.445572736,"data":"[2026-10-08 04:49:14.567] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":713.210424924,"data":"[2026-10-08 04:49:18.325] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":713.495702532,"data":"[   702s] loso_m8a tabicl              nested CV 0.962162  folds [0.962814, 0.961673, 0.961868, 0.962094, 0.962367]\n"}
+,{"stream_name":"stdout","time":716.85838588,"data":"[2026-10-08 04:49:21.980] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":719.742155219,"data":"[2026-10-08 04:49:24.863] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":722.095215185,"data":"[2026-10-08 04:49:27.217] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":725.365216439,"data":"[2026-10-08 04:49:30.487] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":728.641714029,"data":"[2026-10-08 04:49:33.763] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":728.933181481,"data":"[   717s] loso_m9 fm                   nested CV 0.962160  folds [0.962822, 0.961662, 0.961879, 0.96209, 0.962357]\n"}
+,{"stream_name":"stdout","time":732.642781648,"data":"[2026-10-08 04:49:37.763] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":736.042477485,"data":"[2026-10-08 04:49:41.164] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":739.238856056,"data":"[2026-10-08 04:49:44.360] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":743.237563885,"data":"[2026-10-08 04:49:48.349] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":745.875605826,"data":"[2026-10-08 04:49:50.996] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step\n"}
+,{"stream_name":"stdout","time":746.172559835,"data":"[   734s] loso_najiama new             nested CV 0.962163  folds [0.962829, 0.96167, 0.961872, 0.962099, 0.962353]\n"}
+,{"stream_name":"stdout","time":746.175006559,"data":"CV change when a source is removed (negative = the source helps): {'abdullah': -3.8e-05, 'cdeotte tfm': -2e-05, 'cdeotte124': -1.8e-05, 'ours': -1e-05, 'hermengardo': -7e-06, 'amanatar v5': -6e-06, 'sachith7 live': -6e-06, 'orig teacher': -4e-06, 'kagankoral': -2e-06, 'm9 fm': -2e-06, 'stacklevel': -2e-06, 'yekenot': -1e-06, 'forge': -1e-06, 'kratosyan10f': -1e-06, 'm8a tabicl': -0.0, 'najiama new': 1e-06, 'sadamtorres': 2e-06}\n"}
+,{"stream_name":"stdout","time":848.90971765,"data":"[   837s] xgb_meta                     nested CV 0.962032  folds [0.96276, 0.961589, 0.961793, 0.961983, 0.962175]  its [224, 221, 218, 341, 657]\n"}
+,{"stream_name":"stdout","time":953.311197872,"data":"[   942s] xgb_meta_ctx                 nested CV 0.962032  folds [0.962763, 0.961591, 0.9618, 0.961983, 0.962158]  its [224, 212, 214, 315, 658]\n"}
+,{"stream_name":"stdout","time":958.407970986,"data":"lr+xgb_meta*0.1              nested CV 0.962165\n"}
+,{"stream_name":"stdout","time":958.408022411,"data":"lr+xgb_meta_ctx*0.1          nested CV 0.962164\n"}
+,{"stream_name":"stdout","time":958.408056279,"data":"lr+xgb_meta*0.2              nested CV 0.962163\n"}
+,{"stream_name":"stdout","time":958.40806266,"data":"lr+xgb_meta_ctx*0.2          nested CV 0.962163\n"}
+,{"stream_name":"stdout","time":958.408068035,"data":"lr                           nested CV 0.962163\n"}
+,{"stream_name":"stdout","time":958.408073359,"data":"lr+xgb_meta*0.3              nested CV 0.962158\n"}
+,{"stream_name":"stdout","time":958.408078752,"data":"lr+xgb_meta_ctx*0.3          nested CV 0.962158\n"}
+,{"stream_name":"stdout","time":958.408084507,"data":"lr+xgb_meta*0.4              nested CV 0.962150\n"}
+,{"stream_name":"stdout","time":958.408089867,"data":"lr+xgb_meta_ctx*0.4          nested CV 0.962150\n"}
+,{"stream_name":"stdout","time":958.408119069,"data":"lr+xgb_meta*0.5              nested CV 0.962139\n"}
+,{"stream_name":"stdout","time":958.408126427,"data":"lr+xgb_meta_ctx*0.5          nested CV 0.962138\n"}
+,{"stream_name":"stdout","time":958.408131006,"data":"lr+xgb_meta*0.6              nested CV 0.962124\n"}
+,{"stream_name":"stdout","time":959.213291336,"data":"submission_best.csv lr+xgb_meta*0.1 CV 0.962165 (299844, 2) 0.44357\n"}
+,{"stream_name":"stdout","time":959.763224018,"data":"submission_lr.csv lr CV 0.962163 (299844, 2) 0.44356\n"}
+,{"stream_name":"stdout","time":959.763251495,"data":"[   948s] done | best lr+xgb_meta*0.1 CV 0.962165 | pure LR CV 0.962163\n"}
+,{"stream_name":"stderr","time":966.275806322,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":966.275846788,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":966.448150267,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":966.448171397,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":967.303919427,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":967.403051349,"data":"[NbConvertApp] Writing 60339 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":969.946201148,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":970.624325311,"data":"[NbConvertApp] Writing 465432 bytes to __results__.html\n"}
+]
