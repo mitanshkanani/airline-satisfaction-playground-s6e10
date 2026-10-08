@@ -1,0 +1,10 @@
+public-sized subsets: 60000 rows, 300 draws
+  7a_lr   full AUC 0.962174  rank corr with 7a_lr 1.00000  sd of public diff vs 7a_lr 0.000000  max |dev| 0.000000
+  8b_ctx  full AUC 0.962016  rank corr with 7a_lr 0.99475  sd of public diff vs 7a_lr 0.000089  max |dev| 0.000274
+  9_lr    full AUC 0.962163  rank corr with 7a_lr 0.99963  sd of public diff vs 7a_lr 0.000024  max |dev| 0.000071
+  m4      full AUC 0.961990  rank corr with 7a_lr 0.99587  sd of public diff vs 7a_lr 0.000077  max |dev| 0.000251
+  m5a     full AUC 0.961998  rank corr with 7a_lr 0.99580  sd of public diff vs 7a_lr 0.000077  max |dev| 0.000215
+  best of  1 diverse entries: expected public lift +0.000000, 95th pct +0.000128 (sd per entry 0.000077)
+  best of  5 diverse entries: expected public lift +0.000089, 95th pct +0.000177 (sd per entry 0.000077)
+  best of 16 diverse entries: expected public lift +0.000136, 95th pct +0.000211 (sd per entry 0.000077)
+  best of 40 diverse entries: expected public lift +0.000167, 95th pct +0.000233 (sd per entry 0.000077)

@@ -1,0 +1,33 @@
+K=30 done
+K=100 done
+base 0.962182
+
+K=30: best 12 (dAUC x1e5)
+  Leg room service             x rsum                         +0.22  pushed +157 / -0
+  Age                          x On-board service             +0.15  pushed +0 / -60
+  Age                          x Leg room service             +0.15  pushed +0 / -59
+  Gender                       x rsum                         +0.14  pushed +91 / -0
+  Departure Delay in Minutes   x age5                         +0.14  pushed +0 / -34
+  Leg room service             x Arrival Delay in Minutes     +0.12  pushed +0 / -47
+  Inflight wifi service        x Cleanliness                  +0.11  pushed +28 / -0
+  Checkin service              x Arrival Delay in Minutes     +0.09  pushed +0 / -51
+  Seat comfort                 x rsum                         +0.06  pushed +82 / -0
+  Cleanliness                  x Departure Delay in Minutes   +0.05  pushed +0 / -20
+  Inflight entertainment       x age5                         +0.02  pushed +0 / -15
+  Age                          x Inflight entertainment       +0.02  pushed +0 / -17
+  share of groupings with dAUC > 0: 0.037; median +0.000e-5
+
+K=100: best 12 (dAUC x1e5)
+  fd_bin                       x rsum                         +0.00  pushed +0 / -0
+  Age                          x                              +0.00  pushed +0 / -0
+  arr_bin                      x rsum                         +0.00  pushed +0 / -0
+  Inflight wifi service        x                              +0.00  pushed +0 / -0
+  Departure/Arrival time convenient x                              +0.00  pushed +0 / -0
+  Ease of Online booking       x                              +0.00  pushed +0 / -0
+  Gate location                x                              +0.00  pushed +0 / -0
+  Food and drink               x                              +0.00  pushed +0 / -0
+  Online boarding              x                              +0.00  pushed +0 / -0
+  Seat comfort                 x                              +0.00  pushed +0 / -0
+  Inflight entertainment       x                              +0.00  pushed +0 / -0
+  On-board service             x                              +0.00  pushed +0 / -0
+  share of groupings with dAUC > 0: 0.000; median +0.000e-5

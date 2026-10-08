@@ -1,0 +1,17 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-10a-tabpfnlocal",
+  "title": "S6E10 Final Model 10A TabPFNLocal",
+  "code_file": "Final_Model_10A_TabPFNLocal.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [
+    "mitanshkanani/s6e10-final-model-outputs"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,703 @@
+K,col_a,col_b,dAUC,pushed_pos,pushed_neg
+30,Age,,0.0,0,0
+30,Flight Distance,,-9.072634275975044e-05,1903,0
+30,Inflight wifi service,,0.0,0,0
+30,Departure/Arrival time convenient,,0.0,0,0
+30,Ease of Online booking,,0.0,0,0
+30,Gate location,,0.0,0,0
+30,Food and drink,,0.0,0,0
+30,Online boarding,,0.0,0,0
+30,Seat comfort,,0.0,0,0
+30,Inflight entertainment,,0.0,0,0
+30,On-board service,,0.0,0,0
+30,Leg room service,,0.0,0,0
+30,Baggage handling,,0.0,0,0
+30,Checkin service,,0.0,0,0
+30,Cleanliness,,0.0,0,0
+30,Departure Delay in Minutes,,0.0,0,0
+30,Arrival Delay in Minutes,,0.0,0,0
+30,Gender,,0.0,0,0
+30,Customer Type,,0.0,0,0
+30,Type of Travel,,0.0,0,0
+30,Class,,0.0,0,0
+30,age5,,0.0,0,0
+30,dep_bin,,0.0,0,0
+30,arr_bin,,0.0,0,0
+30,fd_bin,,0.0,0,0
+30,rsum,,0.0,0,0
+30,Age,Flight Distance,-5.541857639457248e-05,183,176
+30,Age,Inflight wifi service,0.0,0,0
+30,Age,Departure/Arrival time convenient,-9.2632268497983e-06,0,14
+30,Age,Ease of Online booking,0.0,0,0
+30,Age,Gate location,0.0,0,0
+30,Age,Food and drink,0.0,0,0
+30,Age,Online boarding,0.0,0,0
+30,Age,Seat comfort,0.0,0,0
+30,Age,Inflight entertainment,1.7051869660722474e-07,0,17
+30,Age,On-board service,1.469501835660303e-06,0,60
+30,Age,Leg room service,1.4632442689732628e-06,0,59
+30,Age,Baggage handling,-3.1063853077606396e-06,0,10
+30,Age,Checkin service,0.0,0,0
+30,Age,Cleanliness,0.0,0,0
+30,Age,Departure Delay in Minutes,-3.068848183795936e-06,0,6
+30,Age,Arrival Delay in Minutes,0.0,0,0
+30,Age,Gender,0.0,0,0
+30,Age,Customer Type,-5.766281632402226e-06,0,14
+30,Age,Type of Travel,0.0,0,0
+30,Age,Class,0.0,0,0
+30,Age,age5,0.0,0,0
+30,Age,dep_bin,-1.4552650435817327e-06,0,80
+30,Age,arr_bin,-2.281626822819849e-05,0,225
+30,Age,fd_bin,-2.9521644271390812e-06,0,7
+30,Age,rsum,-9.651209237793168e-05,714,324
+30,Flight Distance,Inflight wifi service,-0.00019310903852121086,6540,548
+30,Flight Distance,Departure/Arrival time convenient,-0.00010455882257309757,3570,41
+30,Flight Distance,Ease of Online booking,-0.00011392875087024024,3605,175
+30,Flight Distance,Gate location,-7.713994838443039e-05,3664,64
+30,Flight Distance,Food and drink,-0.00014285331483432362,3565,99
+30,Flight Distance,Online boarding,-0.00024952102848452284,9073,2189
+30,Flight Distance,Seat comfort,-0.00014218248463071514,8954,200
+30,Flight Distance,Inflight entertainment,-0.00012577134511915222,10023,199
+30,Flight Distance,On-board service,-0.00012163776283158345,9355,316
+30,Flight Distance,Leg room service,-0.00017221082627405515,7406,181
+30,Flight Distance,Baggage handling,-0.00011954507024436456,9572,211
+30,Flight Distance,Checkin service,-0.00012409552981451633,6394,461
+30,Flight Distance,Cleanliness,-0.0001288992966839153,6541,222
+30,Flight Distance,Departure Delay in Minutes,-9.383579891031335e-05,1991,16
+30,Flight Distance,Arrival Delay in Minutes,-9.651748083827627e-05,2049,0
+30,Flight Distance,Gender,-0.00012093011975933265,3692,30
+30,Flight Distance,Customer Type,-0.00012539227396979324,1903,106
+30,Flight Distance,Type of Travel,-0.00013147805156987769,1903,257
+30,Flight Distance,Class,-0.00012100737091202962,1903,196
+30,Flight Distance,age5,-0.000146772434745146,2985,445
+30,Flight Distance,dep_bin,-9.383579891031335e-05,1991,16
+30,Flight Distance,arr_bin,-0.0001052795477675117,2049,20
+30,Flight Distance,fd_bin,-9.072634275975044e-05,1903,0
+30,Flight Distance,rsum,-0.0002117140801418671,1694,1134
+30,Inflight wifi service,Departure/Arrival time convenient,0.0,0,0
+30,Inflight wifi service,Ease of Online booking,0.0,0,0
+30,Inflight wifi service,Gate location,0.0,0,0
+30,Inflight wifi service,Food and drink,0.0,0,0
+30,Inflight wifi service,Online boarding,0.0,0,0
+30,Inflight wifi service,Seat comfort,0.0,0,0
+30,Inflight wifi service,Inflight entertainment,0.0,0,0
+30,Inflight wifi service,On-board service,0.0,0,0
+30,Inflight wifi service,Leg room service,0.0,0,0
+30,Inflight wifi service,Baggage handling,0.0,0,0
+30,Inflight wifi service,Checkin service,0.0,0,0
+30,Inflight wifi service,Cleanliness,1.0808208514845319e-06,28,0
+30,Inflight wifi service,Departure Delay in Minutes,-6.502770763527899e-06,18,0
+30,Inflight wifi service,Arrival Delay in Minutes,-8.502526894771378e-06,33,0
+30,Inflight wifi service,Gender,0.0,0,0
+30,Inflight wifi service,Customer Type,0.0,0,0
+30,Inflight wifi service,Type of Travel,0.0,0,0
+30,Inflight wifi service,Class,0.0,0,0
+30,Inflight wifi service,age5,0.0,0,0
+30,Inflight wifi service,dep_bin,0.0,0,0
+30,Inflight wifi service,arr_bin,0.0,0,0
+30,Inflight wifi service,fd_bin,0.0,0,0
+30,Inflight wifi service,rsum,-4.422411211568722e-06,0,20
+30,Departure/Arrival time convenient,Ease of Online booking,0.0,0,0
+30,Departure/Arrival time convenient,Gate location,0.0,0,0
+30,Departure/Arrival time convenient,Food and drink,0.0,0,0
+30,Departure/Arrival time convenient,Online boarding,0.0,0,0
+30,Departure/Arrival time convenient,Seat comfort,0.0,0,0
+30,Departure/Arrival time convenient,Inflight entertainment,0.0,0,0
+30,Departure/Arrival time convenient,On-board service,0.0,0,0
+30,Departure/Arrival time convenient,Leg room service,0.0,0,0
+30,Departure/Arrival time convenient,Baggage handling,0.0,0,0
+30,Departure/Arrival time convenient,Checkin service,0.0,0,0
+30,Departure/Arrival time convenient,Cleanliness,0.0,0,0
+30,Departure/Arrival time convenient,Departure Delay in Minutes,0.0,0,0
+30,Departure/Arrival time convenient,Arrival Delay in Minutes,0.0,0,0
+30,Departure/Arrival time convenient,Gender,0.0,0,0
+30,Departure/Arrival time convenient,Customer Type,0.0,0,0
+30,Departure/Arrival time convenient,Type of Travel,0.0,0,0
+30,Departure/Arrival time convenient,Class,0.0,0,0
+30,Departure/Arrival time convenient,age5,0.0,0,0
+30,Departure/Arrival time convenient,dep_bin,0.0,0,0
+30,Departure/Arrival time convenient,arr_bin,0.0,0,0
+30,Departure/Arrival time convenient,fd_bin,0.0,0,0
+30,Departure/Arrival time convenient,rsum,0.0,0,0
+30,Ease of Online booking,Gate location,0.0,0,0
+30,Ease of Online booking,Food and drink,0.0,0,0
+30,Ease of Online booking,Online boarding,0.0,0,0
+30,Ease of Online booking,Seat comfort,0.0,0,0
+30,Ease of Online booking,Inflight entertainment,0.0,0,0
+30,Ease of Online booking,On-board service,0.0,0,0
+30,Ease of Online booking,Leg room service,0.0,0,0
+30,Ease of Online booking,Baggage handling,0.0,0,0
+30,Ease of Online booking,Checkin service,0.0,0,0
+30,Ease of Online booking,Cleanliness,0.0,0,0
+30,Ease of Online booking,Departure Delay in Minutes,0.0,0,0
+30,Ease of Online booking,Arrival Delay in Minutes,0.0,0,0
+30,Ease of Online booking,Gender,0.0,0,0
+30,Ease of Online booking,Customer Type,0.0,0,0
+30,Ease of Online booking,Type of Travel,0.0,0,0
+30,Ease of Online booking,Class,0.0,0,0
+30,Ease of Online booking,age5,0.0,0,0
+30,Ease of Online booking,dep_bin,0.0,0,0
+30,Ease of Online booking,arr_bin,0.0,0,0
+30,Ease of Online booking,fd_bin,0.0,0,0
+30,Ease of Online booking,rsum,-2.278565498503582e-06,0,12
+30,Gate location,Food and drink,0.0,0,0
+30,Gate location,Online boarding,0.0,0,0
+30,Gate location,Seat comfort,0.0,0,0
+30,Gate location,Inflight entertainment,0.0,0,0
+30,Gate location,On-board service,0.0,0,0
+30,Gate location,Leg room service,0.0,0,0
+30,Gate location,Baggage handling,0.0,0,0
+30,Gate location,Checkin service,0.0,0,0
+30,Gate location,Cleanliness,0.0,0,0
+30,Gate location,Departure Delay in Minutes,0.0,0,0
+30,Gate location,Arrival Delay in Minutes,0.0,0,0
+30,Gate location,Gender,0.0,0,0
+30,Gate location,Customer Type,0.0,0,0
+30,Gate location,Type of Travel,0.0,0,0
+30,Gate location,Class,0.0,0,0
+30,Gate location,age5,0.0,0,0
+30,Gate location,dep_bin,0.0,0,0
+30,Gate location,arr_bin,0.0,0,0
+30,Gate location,fd_bin,0.0,0,0
+30,Gate location,rsum,0.0,0,0
+30,Food and drink,Online boarding,0.0,0,0
+30,Food and drink,Seat comfort,0.0,0,0
+30,Food and drink,Inflight entertainment,0.0,0,0
+30,Food and drink,On-board service,0.0,0,0
+30,Food and drink,Leg room service,0.0,0,0
+30,Food and drink,Baggage handling,0.0,0,0
+30,Food and drink,Checkin service,0.0,0,0
+30,Food and drink,Cleanliness,0.0,0,0
+30,Food and drink,Departure Delay in Minutes,-2.5174456298460157e-06,0,10
+30,Food and drink,Arrival Delay in Minutes,-5.900148866144761e-06,0,31
+30,Food and drink,Gender,0.0,0,0
+30,Food and drink,Customer Type,0.0,0,0
+30,Food and drink,Type of Travel,0.0,0,0
+30,Food and drink,Class,0.0,0,0
+30,Food and drink,age5,0.0,0,0
+30,Food and drink,dep_bin,0.0,0,0
+30,Food and drink,arr_bin,0.0,0,0
+30,Food and drink,fd_bin,-6.063656770249892e-06,0,4
+30,Food and drink,rsum,-3.600997958708163e-07,13,0
+30,Online boarding,Seat comfort,0.0,0,0
+30,Online boarding,Inflight entertainment,0.0,0,0
+30,Online boarding,On-board service,0.0,0,0
+30,Online boarding,Leg room service,0.0,0,0
+30,Online boarding,Baggage handling,0.0,0,0
+30,Online boarding,Checkin service,0.0,0,0
+30,Online boarding,Cleanliness,0.0,0,0
+30,Online boarding,Departure Delay in Minutes,-1.5103717762143809e-05,0,200
+30,Online boarding,Arrival Delay in Minutes,-1.0817528648954244e-05,0,133
+30,Online boarding,Gender,0.0,0,0
+30,Online boarding,Customer Type,0.0,0,0
+30,Online boarding,Type of Travel,0.0,0,0
+30,Online boarding,Class,0.0,0,0
+30,Online boarding,age5,0.0,0,0
+30,Online boarding,dep_bin,0.0,0,0
+30,Online boarding,arr_bin,-4.001515346296891e-06,0,14
+30,Online boarding,fd_bin,0.0,0,0
+30,Online boarding,rsum,6.88001263737803e-08,94,4
+30,Seat comfort,Inflight entertainment,0.0,0,0
+30,Seat comfort,On-board service,0.0,0,0
+30,Seat comfort,Leg room service,0.0,0,0
+30,Seat comfort,Baggage handling,0.0,0,0
+30,Seat comfort,Checkin service,0.0,0,0
+30,Seat comfort,Cleanliness,0.0,0,0
+30,Seat comfort,Departure Delay in Minutes,-1.3575857493730581e-05,0,100
+30,Seat comfort,Arrival Delay in Minutes,-2.1224416889342734e-05,0,51
+30,Seat comfort,Gender,0.0,0,0
+30,Seat comfort,Customer Type,0.0,0,0
+30,Seat comfort,Type of Travel,0.0,0,0
+30,Seat comfort,Class,0.0,0,0
+30,Seat comfort,age5,0.0,0,0
+30,Seat comfort,dep_bin,0.0,0,0
+30,Seat comfort,arr_bin,0.0,0,0
+30,Seat comfort,fd_bin,0.0,0,0
+30,Seat comfort,rsum,5.776247385957944e-07,82,0
+30,Inflight entertainment,On-board service,0.0,0,0
+30,Inflight entertainment,Leg room service,0.0,0,0
+30,Inflight entertainment,Baggage handling,0.0,0,0
+30,Inflight entertainment,Checkin service,0.0,0,0
+30,Inflight entertainment,Cleanliness,0.0,0,0
+30,Inflight entertainment,Departure Delay in Minutes,-9.202078999015484e-06,0,68
+30,Inflight entertainment,Arrival Delay in Minutes,-9.928896216204741e-06,0,101
+30,Inflight entertainment,Gender,0.0,0,0
+30,Inflight entertainment,Customer Type,0.0,0,0
+30,Inflight entertainment,Type of Travel,0.0,0,0
+30,Inflight entertainment,Class,0.0,0,0
+30,Inflight entertainment,age5,2.47769849193169e-07,0,15
+30,Inflight entertainment,dep_bin,0.0,0,0
+30,Inflight entertainment,arr_bin,0.0,0,0
+30,Inflight entertainment,fd_bin,0.0,0,0
+30,Inflight entertainment,rsum,-1.5238002993855915e-06,121,16
+30,On-board service,Leg room service,0.0,0,0
+30,On-board service,Baggage handling,0.0,0,0
+30,On-board service,Checkin service,0.0,0,0
+30,On-board service,Cleanliness,0.0,0,0
+30,On-board service,Departure Delay in Minutes,-4.499976897887059e-06,0,21
+30,On-board service,Arrival Delay in Minutes,-5.910801628816742e-06,0,20
+30,On-board service,Gender,0.0,0,0
+30,On-board service,Customer Type,0.0,0,0
+30,On-board service,Type of Travel,0.0,0,0
+30,On-board service,Class,0.0,0,0
+30,On-board service,age5,0.0,0,0
+30,On-board service,dep_bin,0.0,0,0
+30,On-board service,arr_bin,0.0,0,0
+30,On-board service,fd_bin,0.0,0,0
+30,On-board service,rsum,-2.521435242597292e-06,98,0
+30,Leg room service,Baggage handling,0.0,0,0
+30,Leg room service,Checkin service,0.0,0,0
+30,Leg room service,Cleanliness,0.0,0,0
+30,Leg room service,Departure Delay in Minutes,-6.2905680633384975e-06,0,29
+30,Leg room service,Arrival Delay in Minutes,1.2141169581925126e-06,0,47
+30,Leg room service,Gender,0.0,0,0
+30,Leg room service,Customer Type,0.0,0,0
+30,Leg room service,Type of Travel,0.0,0,0
+30,Leg room service,Class,0.0,0,0
+30,Leg room service,age5,-2.5025714929238774e-06,0,8
+30,Leg room service,dep_bin,0.0,0,0
+30,Leg room service,arr_bin,0.0,0,0
+30,Leg room service,fd_bin,0.0,0,0
+30,Leg room service,rsum,2.1662189974014368e-06,157,0
+30,Baggage handling,Checkin service,0.0,0,0
+30,Baggage handling,Cleanliness,0.0,0,0
+30,Baggage handling,Departure Delay in Minutes,0.0,0,0
+30,Baggage handling,Arrival Delay in Minutes,0.0,0,0
+30,Baggage handling,Gender,0.0,0,0
+30,Baggage handling,Customer Type,0.0,0,0
+30,Baggage handling,Type of Travel,0.0,0,0
+30,Baggage handling,Class,0.0,0,0
+30,Baggage handling,age5,0.0,0,0
+30,Baggage handling,dep_bin,0.0,0,0
+30,Baggage handling,arr_bin,0.0,0,0
+30,Baggage handling,fd_bin,0.0,0,0
+30,Baggage handling,rsum,-1.892707041095676e-07,64,0
+30,Checkin service,Cleanliness,0.0,0,0
+30,Checkin service,Departure Delay in Minutes,-6.230450724675762e-06,0,9
+30,Checkin service,Arrival Delay in Minutes,8.628406625854623e-07,0,51
+30,Checkin service,Gender,0.0,0,0
+30,Checkin service,Customer Type,0.0,0,0
+30,Checkin service,Type of Travel,0.0,0,0
+30,Checkin service,Class,0.0,0,0
+30,Checkin service,age5,-6.090118994106497e-06,0,9
+30,Checkin service,dep_bin,0.0,0,0
+30,Checkin service,arr_bin,0.0,0,0
+30,Checkin service,fd_bin,0.0,0,0
+30,Checkin service,rsum,-2.364640151686359e-06,8,9
+30,Cleanliness,Departure Delay in Minutes,5.005391301438067e-07,0,20
+30,Cleanliness,Arrival Delay in Minutes,-7.702518495245059e-07,0,14
+30,Cleanliness,Gender,0.0,0,0
+30,Cleanliness,Customer Type,0.0,0,0
+30,Cleanliness,Type of Travel,0.0,0,0
+30,Cleanliness,Class,0.0,0,0
+30,Cleanliness,age5,0.0,0,0
+30,Cleanliness,dep_bin,0.0,0,0
+30,Cleanliness,arr_bin,0.0,0,0
+30,Cleanliness,fd_bin,0.0,0,0
+30,Cleanliness,rsum,-2.2304004437811997e-06,116,11
+30,Departure Delay in Minutes,Arrival Delay in Minutes,0.0,0,0
+30,Departure Delay in Minutes,Gender,0.0,0,0
+30,Departure Delay in Minutes,Customer Type,0.0,0,0
+30,Departure Delay in Minutes,Type of Travel,-5.330056383923143e-06,0,48
+30,Departure Delay in Minutes,Class,-2.917474661856545e-06,0,13
+30,Departure Delay in Minutes,age5,1.3714914535167821e-06,0,34
+30,Departure Delay in Minutes,dep_bin,0.0,0,0
+30,Departure Delay in Minutes,arr_bin,0.0,0,0
+30,Departure Delay in Minutes,fd_bin,0.0,0,0
+30,Departure Delay in Minutes,rsum,-2.0688178174799177e-05,49,62
+30,Arrival Delay in Minutes,Gender,0.0,0,0
+30,Arrival Delay in Minutes,Customer Type,0.0,0,0
+30,Arrival Delay in Minutes,Type of Travel,-2.2122733651652737e-06,0,5
+30,Arrival Delay in Minutes,Class,-2.9261574496786125e-06,0,6
+30,Arrival Delay in Minutes,age5,-1.284126384248907e-05,0,184
+30,Arrival Delay in Minutes,dep_bin,0.0,0,0
+30,Arrival Delay in Minutes,arr_bin,0.0,0,0
+30,Arrival Delay in Minutes,fd_bin,0.0,0,0
+30,Arrival Delay in Minutes,rsum,-1.920488651574459e-05,76,181
+30,Gender,Customer Type,0.0,0,0
+30,Gender,Type of Travel,0.0,0,0
+30,Gender,Class,0.0,0,0
+30,Gender,age5,0.0,0,0
+30,Gender,dep_bin,0.0,0,0
+30,Gender,arr_bin,0.0,0,0
+30,Gender,fd_bin,0.0,0,0
+30,Gender,rsum,1.4482211421196212e-06,91,0
+30,Customer Type,Type of Travel,0.0,0,0
+30,Customer Type,Class,0.0,0,0
+30,Customer Type,age5,0.0,0,0
+30,Customer Type,dep_bin,0.0,0,0
+30,Customer Type,arr_bin,0.0,0,0
+30,Customer Type,fd_bin,0.0,0,0
+30,Customer Type,rsum,0.0,0,0
+30,Type of Travel,Class,0.0,0,0
+30,Type of Travel,age5,0.0,0,0
+30,Type of Travel,dep_bin,-6.277614237881757e-06,0,15
+30,Type of Travel,arr_bin,-6.275023472723795e-06,0,16
+30,Type of Travel,fd_bin,-2.366345255855329e-06,0,10
+30,Type of Travel,rsum,0.0,0,0
+30,Class,age5,0.0,0,0
+30,Class,dep_bin,0.0,0,0
+30,Class,arr_bin,0.0,0,0
+30,Class,fd_bin,0.0,0,0
+30,Class,rsum,0.0,0,0
+30,age5,dep_bin,-1.0912799276563412e-05,0,19
+30,age5,arr_bin,-5.020844843106609e-06,0,15
+30,age5,fd_bin,0.0,0,0
+30,age5,rsum,-2.9225879051408832e-05,57,55
+30,dep_bin,arr_bin,0.0,0,0
+30,dep_bin,fd_bin,0.0,0,0
+30,dep_bin,rsum,-6.9745217752270605e-06,78,10
+30,arr_bin,fd_bin,0.0,0,0
+30,arr_bin,rsum,-4.560301166800507e-06,105,0
+30,fd_bin,rsum,-2.8419699995563263e-06,132,0
+100,Age,,0.0,0,0
+100,Flight Distance,,-9.789855729414043e-06,409,0
+100,Inflight wifi service,,0.0,0,0
+100,Departure/Arrival time convenient,,0.0,0,0
+100,Ease of Online booking,,0.0,0,0
+100,Gate location,,0.0,0,0
+100,Food and drink,,0.0,0,0
+100,Online boarding,,0.0,0,0
+100,Seat comfort,,0.0,0,0
+100,Inflight entertainment,,0.0,0,0
+100,On-board service,,0.0,0,0
+100,Leg room service,,0.0,0,0
+100,Baggage handling,,0.0,0,0
+100,Checkin service,,0.0,0,0
+100,Cleanliness,,0.0,0,0
+100,Departure Delay in Minutes,,0.0,0,0
+100,Arrival Delay in Minutes,,0.0,0,0
+100,Gender,,0.0,0,0
+100,Customer Type,,0.0,0,0
+100,Type of Travel,,0.0,0,0
+100,Class,,0.0,0,0
+100,age5,,0.0,0,0
+100,dep_bin,,0.0,0,0
+100,arr_bin,,0.0,0,0
+100,fd_bin,,0.0,0,0
+100,rsum,,0.0,0,0
+100,Age,Flight Distance,0.0,0,0
+100,Age,Inflight wifi service,0.0,0,0
+100,Age,Departure/Arrival time convenient,0.0,0,0
+100,Age,Ease of Online booking,0.0,0,0
+100,Age,Gate location,0.0,0,0
+100,Age,Food and drink,0.0,0,0
+100,Age,Online boarding,0.0,0,0
+100,Age,Seat comfort,0.0,0,0
+100,Age,Inflight entertainment,0.0,0,0
+100,Age,On-board service,0.0,0,0
+100,Age,Leg room service,0.0,0,0
+100,Age,Baggage handling,0.0,0,0
+100,Age,Checkin service,0.0,0,0
+100,Age,Cleanliness,0.0,0,0
+100,Age,Departure Delay in Minutes,0.0,0,0
+100,Age,Arrival Delay in Minutes,0.0,0,0
+100,Age,Gender,0.0,0,0
+100,Age,Customer Type,0.0,0,0
+100,Age,Type of Travel,0.0,0,0
+100,Age,Class,0.0,0,0
+100,Age,age5,0.0,0,0
+100,Age,dep_bin,0.0,0,0
+100,Age,arr_bin,0.0,0,0
+100,Age,fd_bin,0.0,0,0
+100,Age,rsum,-5.384735598523704e-07,41,0
+100,Flight Distance,Inflight wifi service,-3.7106792002417066e-06,1076,0
+100,Flight Distance,Departure/Arrival time convenient,-2.4441095951566183e-06,626,0
+100,Flight Distance,Ease of Online booking,-2.2052708499309404e-06,563,0
+100,Flight Distance,Gate location,-2.5064535019714285e-06,596,0
+100,Flight Distance,Food and drink,-4.409258732906984e-06,295,0
+100,Flight Distance,Online boarding,-4.982455167223954e-06,1239,38
+100,Flight Distance,Seat comfort,-2.2960717867004377e-06,1727,0
+100,Flight Distance,Inflight entertainment,-3.880353621976695e-06,1577,0
+100,Flight Distance,On-board service,-1.1211668449750967e-05,1562,0
+100,Flight Distance,Leg room service,-6.04977175933108e-06,1407,0
+100,Flight Distance,Baggage handling,-1.1238254831624772e-05,1559,0
+100,Flight Distance,Checkin service,-2.000285872494345e-06,686,0
+100,Flight Distance,Cleanliness,-4.793321036866693e-06,770,0
+100,Flight Distance,Departure Delay in Minutes,-7.37407072937124e-06,366,0
+100,Flight Distance,Arrival Delay in Minutes,-7.344728038316539e-06,340,0
+100,Flight Distance,Gender,-1.5955719426807846e-06,609,0
+100,Flight Distance,Customer Type,-9.789855729414043e-06,409,0
+100,Flight Distance,Type of Travel,-9.789855729414043e-06,409,0
+100,Flight Distance,Class,-9.789855729414043e-06,409,0
+100,Flight Distance,age5,-7.460526133762357e-06,262,0
+100,Flight Distance,dep_bin,-7.37407072937124e-06,366,0
+100,Flight Distance,arr_bin,-7.344728038316539e-06,340,0
+100,Flight Distance,fd_bin,-9.789855729414043e-06,409,0
+100,Flight Distance,rsum,0.0,0,0
+100,Inflight wifi service,Departure/Arrival time convenient,0.0,0,0
+100,Inflight wifi service,Ease of Online booking,0.0,0,0
+100,Inflight wifi service,Gate location,0.0,0,0
+100,Inflight wifi service,Food and drink,0.0,0,0
+100,Inflight wifi service,Online boarding,0.0,0,0
+100,Inflight wifi service,Seat comfort,0.0,0,0
+100,Inflight wifi service,Inflight entertainment,0.0,0,0
+100,Inflight wifi service,On-board service,0.0,0,0
+100,Inflight wifi service,Leg room service,0.0,0,0
+100,Inflight wifi service,Baggage handling,0.0,0,0
+100,Inflight wifi service,Checkin service,0.0,0,0
+100,Inflight wifi service,Cleanliness,0.0,0,0
+100,Inflight wifi service,Departure Delay in Minutes,0.0,0,0
+100,Inflight wifi service,Arrival Delay in Minutes,0.0,0,0
+100,Inflight wifi service,Gender,0.0,0,0
+100,Inflight wifi service,Customer Type,0.0,0,0
+100,Inflight wifi service,Type of Travel,0.0,0,0
+100,Inflight wifi service,Class,0.0,0,0
+100,Inflight wifi service,age5,0.0,0,0
+100,Inflight wifi service,dep_bin,0.0,0,0
+100,Inflight wifi service,arr_bin,0.0,0,0
+100,Inflight wifi service,fd_bin,0.0,0,0
+100,Inflight wifi service,rsum,0.0,0,0
+100,Departure/Arrival time convenient,Ease of Online booking,0.0,0,0
+100,Departure/Arrival time convenient,Gate location,0.0,0,0
+100,Departure/Arrival time convenient,Food and drink,0.0,0,0
+100,Departure/Arrival time convenient,Online boarding,0.0,0,0
+100,Departure/Arrival time convenient,Seat comfort,0.0,0,0
+100,Departure/Arrival time convenient,Inflight entertainment,0.0,0,0
+100,Departure/Arrival time convenient,On-board service,0.0,0,0
+100,Departure/Arrival time convenient,Leg room service,0.0,0,0
+100,Departure/Arrival time convenient,Baggage handling,0.0,0,0
+100,Departure/Arrival time convenient,Checkin service,0.0,0,0
+100,Departure/Arrival time convenient,Cleanliness,0.0,0,0
+100,Departure/Arrival time convenient,Departure Delay in Minutes,0.0,0,0
+100,Departure/Arrival time convenient,Arrival Delay in Minutes,0.0,0,0
+100,Departure/Arrival time convenient,Gender,0.0,0,0
+100,Departure/Arrival time convenient,Customer Type,0.0,0,0
+100,Departure/Arrival time convenient,Type of Travel,0.0,0,0
+100,Departure/Arrival time convenient,Class,0.0,0,0
+100,Departure/Arrival time convenient,age5,0.0,0,0
+100,Departure/Arrival time convenient,dep_bin,0.0,0,0
+100,Departure/Arrival time convenient,arr_bin,0.0,0,0
+100,Departure/Arrival time convenient,fd_bin,0.0,0,0
+100,Departure/Arrival time convenient,rsum,0.0,0,0
+100,Ease of Online booking,Gate location,0.0,0,0
+100,Ease of Online booking,Food and drink,0.0,0,0
+100,Ease of Online booking,Online boarding,0.0,0,0
+100,Ease of Online booking,Seat comfort,0.0,0,0
+100,Ease of Online booking,Inflight entertainment,0.0,0,0
+100,Ease of Online booking,On-board service,0.0,0,0
+100,Ease of Online booking,Leg room service,0.0,0,0
+100,Ease of Online booking,Baggage handling,0.0,0,0
+100,Ease of Online booking,Checkin service,0.0,0,0
+100,Ease of Online booking,Cleanliness,0.0,0,0
+100,Ease of Online booking,Departure Delay in Minutes,0.0,0,0
+100,Ease of Online booking,Arrival Delay in Minutes,0.0,0,0
+100,Ease of Online booking,Gender,0.0,0,0
+100,Ease of Online booking,Customer Type,0.0,0,0
+100,Ease of Online booking,Type of Travel,0.0,0,0
+100,Ease of Online booking,Class,0.0,0,0
+100,Ease of Online booking,age5,0.0,0,0
+100,Ease of Online booking,dep_bin,0.0,0,0
+100,Ease of Online booking,arr_bin,0.0,0,0
+100,Ease of Online booking,fd_bin,0.0,0,0
+100,Ease of Online booking,rsum,0.0,0,0
+100,Gate location,Food and drink,0.0,0,0
+100,Gate location,Online boarding,0.0,0,0
+100,Gate location,Seat comfort,0.0,0,0
+100,Gate location,Inflight entertainment,0.0,0,0
+100,Gate location,On-board service,0.0,0,0
+100,Gate location,Leg room service,0.0,0,0
+100,Gate location,Baggage handling,0.0,0,0
+100,Gate location,Checkin service,0.0,0,0
+100,Gate location,Cleanliness,0.0,0,0
+100,Gate location,Departure Delay in Minutes,0.0,0,0
+100,Gate location,Arrival Delay in Minutes,0.0,0,0
+100,Gate location,Gender,0.0,0,0
+100,Gate location,Customer Type,0.0,0,0
+100,Gate location,Type of Travel,0.0,0,0
+100,Gate location,Class,0.0,0,0
+100,Gate location,age5,0.0,0,0
+100,Gate location,dep_bin,0.0,0,0
+100,Gate location,arr_bin,0.0,0,0
+100,Gate location,fd_bin,0.0,0,0
+100,Gate location,rsum,0.0,0,0
+100,Food and drink,Online boarding,0.0,0,0
+100,Food and drink,Seat comfort,0.0,0,0
+100,Food and drink,Inflight entertainment,0.0,0,0
+100,Food and drink,On-board service,0.0,0,0
+100,Food and drink,Leg room service,0.0,0,0
+100,Food and drink,Baggage handling,0.0,0,0
+100,Food and drink,Checkin service,0.0,0,0
+100,Food and drink,Cleanliness,0.0,0,0
+100,Food and drink,Departure Delay in Minutes,0.0,0,0
+100,Food and drink,Arrival Delay in Minutes,0.0,0,0
+100,Food and drink,Gender,0.0,0,0
+100,Food and drink,Customer Type,0.0,0,0
+100,Food and drink,Type of Travel,0.0,0,0
+100,Food and drink,Class,0.0,0,0
+100,Food and drink,age5,0.0,0,0
+100,Food and drink,dep_bin,0.0,0,0
+100,Food and drink,arr_bin,0.0,0,0
+100,Food and drink,fd_bin,0.0,0,0
+100,Food and drink,rsum,0.0,0,0
+100,Online boarding,Seat comfort,0.0,0,0
+100,Online boarding,Inflight entertainment,0.0,0,0
+100,Online boarding,On-board service,0.0,0,0
+100,Online boarding,Leg room service,0.0,0,0
+100,Online boarding,Baggage handling,0.0,0,0
+100,Online boarding,Checkin service,0.0,0,0
+100,Online boarding,Cleanliness,0.0,0,0
+100,Online boarding,Departure Delay in Minutes,0.0,0,0
+100,Online boarding,Arrival Delay in Minutes,0.0,0,0
+100,Online boarding,Gender,0.0,0,0
+100,Online boarding,Customer Type,0.0,0,0
+100,Online boarding,Type of Travel,0.0,0,0
+100,Online boarding,Class,0.0,0,0
+100,Online boarding,age5,0.0,0,0
+100,Online boarding,dep_bin,0.0,0,0
+100,Online boarding,arr_bin,0.0,0,0
+100,Online boarding,fd_bin,0.0,0,0
+100,Online boarding,rsum,0.0,0,0
+100,Seat comfort,Inflight entertainment,0.0,0,0
+100,Seat comfort,On-board service,0.0,0,0
+100,Seat comfort,Leg room service,0.0,0,0
+100,Seat comfort,Baggage handling,0.0,0,0
+100,Seat comfort,Checkin service,0.0,0,0
+100,Seat comfort,Cleanliness,0.0,0,0
+100,Seat comfort,Departure Delay in Minutes,0.0,0,0
+100,Seat comfort,Arrival Delay in Minutes,0.0,0,0
+100,Seat comfort,Gender,0.0,0,0
+100,Seat comfort,Customer Type,0.0,0,0
+100,Seat comfort,Type of Travel,0.0,0,0
+100,Seat comfort,Class,0.0,0,0
+100,Seat comfort,age5,0.0,0,0
+100,Seat comfort,dep_bin,0.0,0,0
+100,Seat comfort,arr_bin,0.0,0,0
+100,Seat comfort,fd_bin,0.0,0,0
+100,Seat comfort,rsum,0.0,0,0
+100,Inflight entertainment,On-board service,0.0,0,0
+100,Inflight entertainment,Leg room service,0.0,0,0
+100,Inflight entertainment,Baggage handling,0.0,0,0
+100,Inflight entertainment,Checkin service,0.0,0,0
+100,Inflight entertainment,Cleanliness,0.0,0,0
+100,Inflight entertainment,Departure Delay in Minutes,0.0,0,0
+100,Inflight entertainment,Arrival Delay in Minutes,0.0,0,0
+100,Inflight entertainment,Gender,0.0,0,0
+100,Inflight entertainment,Customer Type,0.0,0,0
+100,Inflight entertainment,Type of Travel,0.0,0,0
+100,Inflight entertainment,Class,0.0,0,0
+100,Inflight entertainment,age5,0.0,0,0
+100,Inflight entertainment,dep_bin,0.0,0,0
+100,Inflight entertainment,arr_bin,0.0,0,0
+100,Inflight entertainment,fd_bin,0.0,0,0
+100,Inflight entertainment,rsum,-2.6741165648491716e-07,41,0
+100,On-board service,Leg room service,0.0,0,0
+100,On-board service,Baggage handling,0.0,0,0
+100,On-board service,Checkin service,0.0,0,0
+100,On-board service,Cleanliness,0.0,0,0
+100,On-board service,Departure Delay in Minutes,0.0,0,0
+100,On-board service,Arrival Delay in Minutes,0.0,0,0
+100,On-board service,Gender,0.0,0,0
+100,On-board service,Customer Type,0.0,0,0
+100,On-board service,Type of Travel,0.0,0,0
+100,On-board service,Class,0.0,0,0
+100,On-board service,age5,0.0,0,0
+100,On-board service,dep_bin,0.0,0,0
+100,On-board service,arr_bin,0.0,0,0
+100,On-board service,fd_bin,0.0,0,0
+100,On-board service,rsum,-1.702033350925447e-06,32,0
+100,Leg room service,Baggage handling,0.0,0,0
+100,Leg room service,Checkin service,0.0,0,0
+100,Leg room service,Cleanliness,0.0,0,0
+100,Leg room service,Departure Delay in Minutes,0.0,0,0
+100,Leg room service,Arrival Delay in Minutes,0.0,0,0
+100,Leg room service,Gender,0.0,0,0
+100,Leg room service,Customer Type,0.0,0,0
+100,Leg room service,Type of Travel,0.0,0,0
+100,Leg room service,Class,0.0,0,0
+100,Leg room service,age5,0.0,0,0
+100,Leg room service,dep_bin,0.0,0,0
+100,Leg room service,arr_bin,0.0,0,0
+100,Leg room service,fd_bin,0.0,0,0
+100,Leg room service,rsum,0.0,0,0
+100,Baggage handling,Checkin service,0.0,0,0
+100,Baggage handling,Cleanliness,0.0,0,0
+100,Baggage handling,Departure Delay in Minutes,0.0,0,0
+100,Baggage handling,Arrival Delay in Minutes,0.0,0,0
+100,Baggage handling,Gender,0.0,0,0
+100,Baggage handling,Customer Type,0.0,0,0
+100,Baggage handling,Type of Travel,0.0,0,0
+100,Baggage handling,Class,0.0,0,0
+100,Baggage handling,age5,0.0,0,0
+100,Baggage handling,dep_bin,0.0,0,0
+100,Baggage handling,arr_bin,0.0,0,0
+100,Baggage handling,fd_bin,0.0,0,0
+100,Baggage handling,rsum,0.0,0,0
+100,Checkin service,Cleanliness,0.0,0,0
+100,Checkin service,Departure Delay in Minutes,0.0,0,0
+100,Checkin service,Arrival Delay in Minutes,0.0,0,0
+100,Checkin service,Gender,0.0,0,0
+100,Checkin service,Customer Type,0.0,0,0
+100,Checkin service,Type of Travel,0.0,0,0
+100,Checkin service,Class,0.0,0,0
+100,Checkin service,age5,0.0,0,0
+100,Checkin service,dep_bin,0.0,0,0
+100,Checkin service,arr_bin,0.0,0,0
+100,Checkin service,fd_bin,0.0,0,0
+100,Checkin service,rsum,0.0,0,0
+100,Cleanliness,Departure Delay in Minutes,0.0,0,0
+100,Cleanliness,Arrival Delay in Minutes,0.0,0,0
+100,Cleanliness,Gender,0.0,0,0
+100,Cleanliness,Customer Type,0.0,0,0
+100,Cleanliness,Type of Travel,0.0,0,0
+100,Cleanliness,Class,0.0,0,0
+100,Cleanliness,age5,0.0,0,0
+100,Cleanliness,dep_bin,0.0,0,0
+100,Cleanliness,arr_bin,0.0,0,0
+100,Cleanliness,fd_bin,0.0,0,0
+100,Cleanliness,rsum,0.0,0,0
+100,Departure Delay in Minutes,Arrival Delay in Minutes,0.0,0,0
+100,Departure Delay in Minutes,Gender,0.0,0,0
+100,Departure Delay in Minutes,Customer Type,0.0,0,0
+100,Departure Delay in Minutes,Type of Travel,0.0,0,0
+100,Departure Delay in Minutes,Class,0.0,0,0
+100,Departure Delay in Minutes,age5,0.0,0,0
+100,Departure Delay in Minutes,dep_bin,0.0,0,0
+100,Departure Delay in Minutes,arr_bin,0.0,0,0
+100,Departure Delay in Minutes,fd_bin,0.0,0,0
+100,Departure Delay in Minutes,rsum,0.0,0,0
+100,Arrival Delay in Minutes,Gender,0.0,0,0
+100,Arrival Delay in Minutes,Customer Type,0.0,0,0
+100,Arrival Delay in Minutes,Type of Travel,0.0,0,0
+100,Arrival Delay in Minutes,Class,0.0,0,0
+100,Arrival Delay in Minutes,age5,0.0,0,0
+100,Arrival Delay in Minutes,dep_bin,0.0,0,0
+100,Arrival Delay in Minutes,arr_bin,0.0,0,0
+100,Arrival Delay in Minutes,fd_bin,0.0,0,0
+100,Arrival Delay in Minutes,rsum,0.0,0,0
+100,Gender,Customer Type,0.0,0,0
+100,Gender,Type of Travel,0.0,0,0
+100,Gender,Class,0.0,0,0
+100,Gender,age5,0.0,0,0
+100,Gender,dep_bin,0.0,0,0
+100,Gender,arr_bin,0.0,0,0
+100,Gender,fd_bin,0.0,0,0
+100,Gender,rsum,0.0,0,0
+100,Customer Type,Type of Travel,0.0,0,0
+100,Customer Type,Class,0.0,0,0
+100,Customer Type,age5,0.0,0,0
+100,Customer Type,dep_bin,0.0,0,0
+100,Customer Type,arr_bin,0.0,0,0
+100,Customer Type,fd_bin,0.0,0,0
+100,Customer Type,rsum,0.0,0,0
+100,Type of Travel,Class,0.0,0,0
+100,Type of Travel,age5,0.0,0,0
+100,Type of Travel,dep_bin,0.0,0,0
+100,Type of Travel,arr_bin,0.0,0,0
+100,Type of Travel,fd_bin,0.0,0,0
+100,Type of Travel,rsum,0.0,0,0
+100,Class,age5,0.0,0,0
+100,Class,dep_bin,0.0,0,0
+100,Class,arr_bin,0.0,0,0
+100,Class,fd_bin,0.0,0,0
+100,Class,rsum,0.0,0,0
+100,age5,dep_bin,0.0,0,0
+100,age5,arr_bin,0.0,0,0
+100,age5,fd_bin,0.0,0,0
+100,age5,rsum,0.0,0,0
+100,dep_bin,arr_bin,0.0,0,0
+100,dep_bin,fd_bin,0.0,0,0
+100,dep_bin,rsum,-1.4419801297460566e-06,33,0
+100,arr_bin,fd_bin,0.0,0,0
+100,arr_bin,rsum,0.0,0,0
+100,fd_bin,rsum,0.0,0,0

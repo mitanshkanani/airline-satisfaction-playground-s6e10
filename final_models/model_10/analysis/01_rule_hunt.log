@@ -1,0 +1,89 @@
+rows train 699635 test 299844 original 129880; stack AUC 0.962182
+
+== A. calibration at the extremes (stack prob quantiles) ==
+  q0.000-0.001: n=    700  p in [0.00559,0.01060]  mean p 0.00952  actual 0.00857
+  q0.001-0.005: n=   2799  p in [0.01060,0.01314]  mean p 0.01214  actual 0.01286
+  q0.005-0.010: n=   3498  p in [0.01314,0.01469]  mean p 0.01398  actual 0.01401
+  q0.010-0.020: n=   6996  p in [0.01469,0.01671]  mean p 0.01576  actual 0.01401
+  q0.020-0.050: n=  20989  p in [0.01671,0.02066]  mean p 0.01884  actual 0.01787
+  q0.050-0.100: n=  34982  p in [0.02066,0.02507]  mean p 0.02298  actual 0.02310
+  q0.100-0.300: n= 139927  p in [0.02507,0.03925]  mean p 0.03181  actual 0.03162
+  q0.300-0.500: n= 139926  p in [0.03925,0.16659]  mean p 0.06382  actual 0.06393
+  q0.500-0.700: n= 139927  p in [0.16659,0.93720]  mean p 0.67043  actual 0.67010
+  q0.700-0.900: n= 139927  p in [0.93720,0.96696]  mean p 0.95301  actual 0.95400
+  q0.900-0.950: n=  34982  p in [0.96696,0.97573]  mean p 0.97093  actual 0.96993
+  q0.950-0.980: n=  20989  p in [0.97573,0.98532]  mean p 0.98005  actual 0.97870
+  q0.980-0.990: n=   6996  p in [0.98532,0.99001]  mean p 0.98759  actual 0.98856
+  q0.990-0.995: n=   3498  p in [0.99001,0.99274]  mean p 0.99129  actual 0.99171
+  q0.995-0.999: n=   2799  p in [0.99274,0.99595]  mean p 0.99422  actual 0.99536
+  q0.999-1.000: n=    700  p in [0.99595,0.99773]  mean p 0.99658  actual 0.99714
+
+== B. id-order checks ==
+  train ids sorted: True  test ids sorted: True
+  lag  1: corr(y) -0.00092   corr(residual) +0.00059
+  lag  2: corr(y) +0.00022   corr(residual) +0.00005
+  lag  3: corr(y) -0.00005   corr(residual) -0.00012
+  lag 10: corr(y) -0.00117   corr(residual) +0.00043
+  P(adjacent rows share Flight Distance) = 0.00239  vs chance 0.00235
+  P(adjacent rows share Age) = 0.02046  vs chance 0.02053
+  P(adjacent rows share Class) = 0.45962  vs chance 0.46008
+  P(adjacent rows share Type of Travel) = 0.58901  vs chance 0.58904
+  P(adjacent rows share Online boarding) = 0.22112  vs chance 0.22051
+
+== C. value artifacts ==
+  Age: original range [7, 85], train [7, 85]; train values not in original 0 (rate nan, stack nan), test 0; fractional 0.00000
+  Flight Distance: original range [31, 4983], train [67, 4983]; train values not in original 4 (rate 0.000, stack 0.033), test 1; fractional 0.00000
+  Departure Delay in Minutes: original range [0, 1592], train [0, 489]; train values not in original 0 (rate nan, stack nan), test 0; fractional 0.00000
+  Arrival Delay in Minutes: original range [0.0, 1584.0], train [0.0, 491.0]; train values not in original 0 (rate nan, stack nan), test 0; fractional 0.00000
+  arrival NaN: train 292 rate 0.3630 stack 0.3708; test 130
+
+== D. near-pure values (n>=30, rate<=0.01 or >=0.99) ==
+            col value   n     rate  stack_mean      gap
+Flight Distance  3473 592 0.993243    0.986326 0.006917
+Flight Distance  3354 320 0.996875    0.993558 0.003317
+Flight Distance  3180 185 1.000000    0.994393 0.005607
+Flight Distance  1677 184 0.994565    0.990570 0.003995
+Flight Distance  3166 161 0.993789    0.982511 0.011278
+Flight Distance  2134 154 0.993506    0.977689 0.015817
+Flight Distance  3248 150 0.993333    0.987057 0.006277
+Flight Distance  3798 135 0.992593    0.988008 0.004584
+Flight Distance  3385 122 1.000000    0.990417 0.009583
+Flight Distance  1718 121 0.991736    0.973227 0.018508
+Flight Distance  3840 116 0.991379    0.985506 0.005873
+Flight Distance  2189 108 1.000000    0.989958 0.010042
+Flight Distance  3243 105 0.990476    0.981088 0.009388
+Flight Distance  2232 102 0.990196    0.971971 0.018225
+Flight Distance  2175 102 0.990196    0.989333 0.000863
+Flight Distance  3303  91 1.000000    0.988796 0.011204
+Flight Distance  2148  86 1.000000    0.990294 0.009706
+Flight Distance  2194  77 1.000000    0.988450 0.011550
+Flight Distance  3519  63 1.000000    0.987896 0.012104
+Flight Distance  3141  57 1.000000    0.988227 0.011773
+Flight Distance  3275  52 1.000000    0.989474 0.010526
+Flight Distance  3233  51 1.000000    0.986172 0.013828
+Flight Distance  3148  48 1.000000    0.990331 0.009669
+Flight Distance  3343  47 1.000000    0.991402 0.008598
+Flight Distance  3073  44 1.000000    0.968976 0.031024
+Flight Distance  2964  42 1.000000    0.984160 0.015840
+Flight Distance  2955  40 1.000000    0.982448 0.017552
+Flight Distance  2180  38 1.000000    0.988437 0.011563
+Flight Distance  3512  35 1.000000    0.982345 0.017655
+Flight Distance  2774  32 1.000000    0.975480 0.024520
+
+  largest |rate - stack mean| (n>=200):
+                     col value   n     rate  stack_mean       gap
+         Flight Distance   255 235 0.153191    0.189323 -0.036132
+         Flight Distance   160 211 0.507109    0.537412 -0.030303
+Arrival Delay in Minutes  39.0 241 0.381743    0.352087  0.029656
+         Flight Distance   240 366 0.467213    0.439415  0.027798
+         Flight Distance  1185 210 0.304762    0.276977  0.027784
+         Flight Distance   825 279 0.247312    0.274439 -0.027127
+         Flight Distance  3234 210 0.614286    0.588882  0.025403
+         Flight Distance   784 224 0.299107    0.274106  0.025001
+         Flight Distance   979 200 0.205000    0.229376 -0.024376
+         Flight Distance   687 276 0.112319    0.136690 -0.024371
+         Flight Distance   785 279 0.222222    0.198246  0.023976
+         Flight Distance   873 209 0.483254    0.459337  0.023917
+         Flight Distance  1346 488 0.354508    0.378374 -0.023866
+         Flight Distance   461 243 0.304527    0.328294 -0.023767
+         Flight Distance  1190 258 0.399225    0.422954 -0.023729
