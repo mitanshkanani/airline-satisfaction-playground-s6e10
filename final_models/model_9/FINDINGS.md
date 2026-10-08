@@ -32,6 +32,12 @@ sd 0.000020, and the better-CV model shows *behind* 38% of the time (it did: 8B 
 Between different teams' stacks the sd is larger. **A 0.00003 public gap is about 1 sd, so ranks 1-6 are a coin flip
 on public.** The private 80% decides, and private follows CV.
 
+## 5. Does label noise depend on how typical a row is? No (`05_typicality_platt.py`)
+I used 13 typicality measures: support of the rating pattern / pattern+segment / route+segment / age+route in the original data and in
+train+test, the over-production ratio, and rating dispersion. A fold-nested per-group Platt fit (slope + shift, so it can make atypical
+rows less confident) **hurt in all 26 variants** (−0.000009 to −0.00003). The confident-error rate is flat at 4.0-4.7% across all
+typicality bins. Label flips are uniform: there is nothing to learn about which rows are noisy.
+
 ## Conclusion
 No data edge exists that we haven't used. Our nested CV of 0.96218 is at the label-noise ceiling. The two things
 that can still move the private rank:
