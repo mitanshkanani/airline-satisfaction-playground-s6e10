@@ -1,4 +1,9 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57314515,submission_0_lr_all_C0.3.csv,2026-10-17 14:26:15.527000,"Final Model 13 | M11 + 10A + 13A, LR all C=0.3 | CV 0.962249",SubmissionStatus.COMPLETE,0.96186,
+57314510,submission_4_rankavg_top3.csv,2026-10-17 14:26:06.830000,"Final Model 13 | M11 + 10A TabPFN + 13A route-Transformer, rank-avg top3 | CV 0.962322",SubmissionStatus.COMPLETE,0.96186,
+57310655,submission_1_lr_nostack_C0.003.csv,2026-10-17 12:15:40.943000,"Final Model 13B | M11 members + 10A TabPFN-local, LR nostack C=0.003 | CV 0.962222",SubmissionStatus.COMPLETE,0.96186,
+57310650,submission_4_rankavg_top3.csv,2026-10-17 12:15:32.540000,"Final Model 13B | M11 members + 10A TabPFN-local, rank-avg top3 LR | CV 0.962237",SubmissionStatus.COMPLETE,0.96185,
+57310045,submission_10a.csv,2026-10-17 11:55:25.157000,"Final Model 10A | TabPFN-3.5 route-local, 2 seeds, single model | CV 0.961323",SubmissionStatus.COMPLETE,0.96072,
 57304780,submission_4_rankavg_top3.csv,2026-10-17 09:13:15.707000,Final Model 12 | rank-avg top3 LR stackers | CV 0.962231,SubmissionStatus.COMPLETE,0.96185,
 57304774,submission_0_lr_greedy_C0.003.csv,2026-10-17 09:13:07.850000,Final Model 12 | greedy 10 sources 193 members LR C=0.003 (3-seed CV) | CV 0.962225,SubmissionStatus.COMPLETE,0.96182,
 57302418,submission_best.csv,2026-10-17 07:59:02.537000,"Final Model 11 | megastack 272 members + new public libs, LR C=0.1 + 0.1 XGB-ctx | CV 0.962337",SubmissionStatus.COMPLETE,0.96187,

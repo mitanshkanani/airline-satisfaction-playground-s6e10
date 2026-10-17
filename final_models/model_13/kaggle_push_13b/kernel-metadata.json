@@ -13,6 +13,7 @@
   "dataset_sources": [],
   "kernel_sources": [
     "mitanshkanani/s6e10-final-model-11-megastack",
-    "mitanshkanani/s6e10-final-model-13a-routetransformer"
+    "mitanshkanani/s6e10-final-model-13a-routetransformer",
+    "mitanshkanani/s6e10-final-model-10a-tabpfnlocal"
   ]
 }

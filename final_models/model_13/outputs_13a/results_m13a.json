@@ -1,0 +1,49 @@
+{
+ "budget_h": 4.3,
+ "columns": [
+  "Age",
+  "Flight Distance",
+  "Inflight wifi service",
+  "Departure/Arrival time convenient",
+  "Ease of Online booking",
+  "Gate location",
+  "Food and drink",
+  "Online boarding",
+  "Seat comfort",
+  "Inflight entertainment",
+  "On-board service",
+  "Leg room service",
+  "Baggage handling",
+  "Checkin service",
+  "Cleanliness",
+  "Departure Delay in Minutes",
+  "Arrival Delay in Minutes",
+  "Gender",
+  "Customer Type",
+  "Type of Travel",
+  "Class"
+ ],
+ "numeric": [
+  "Age",
+  "Flight Distance",
+  "Departure Delay in Minutes",
+  "Arrival Delay in Minutes"
+ ],
+ "vocab": 3697,
+ "auc_s0": 0.9593121030009133,
+ "auc_s1": 0.9593331296298548,
+ "auc_s2": 0.9593988932720467,
+ "auc_s3": 0.9592698218467501,
+ "auc_s4": 0.95939319339429,
+ "auc_s5": 0.9591455976105391,
+ "seeds_done": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "auc_avg": 0.9606089740581765,
+ "total_minutes": 117.7
+}
