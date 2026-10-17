@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/2320037751.py", line 43, in safe
+    fn(); tick(f"{tag}: +{len(OOF) - n0}")
+    ~~^^
+  File "/tmp/ipykernel_23/2399227093.py", line 35, in l_dp
+    d = find_dir("s6e10-numeric-keys-catboost-ctr")
+  File "/tmp/ipykernel_23/2320037751.py", line 14, in find_dir
+    assert hits, f"input not attached: {slug}"
+           ^^^^
+AssertionError: input not attached: s6e10-numeric-keys-catboost-ctr

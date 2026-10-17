@@ -1,0 +1,17 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-12-robuststack",
+  "title": "S6E10 Final Model 12 RobustStack",
+  "code_file": "Final_Model_12_RobustStack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "mitanshkanani/s6e10-final-model-11-megastack"
+  ]
+}

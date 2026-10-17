@@ -1,0 +1,517 @@
+{
+ "results": {
+  "lr_C0.0003": {
+   "cv": 0.9621737714234835,
+   "folds": [
+    0.962824,
+    0.961681,
+    0.961876,
+    0.962082,
+    0.962411
+   ],
+   "C": 0.0003,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C0.001": {
+   "cv": 0.9622066616004178,
+   "folds": [
+    0.962858,
+    0.96172,
+    0.961905,
+    0.962135,
+    0.962421
+   ],
+   "C": 0.001,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C0.003": {
+   "cv": 0.9621984134692747,
+   "folds": [
+    0.962866,
+    0.961715,
+    0.961888,
+    0.96213,
+    0.962397
+   ],
+   "C": 0.003,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C0.01": {
+   "cv": 0.9621878009711282,
+   "folds": [
+    0.962845,
+    0.961705,
+    0.96188,
+    0.962103,
+    0.962411
+   ],
+   "C": 0.01,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C0.03": {
+   "cv": 0.9622282519235623,
+   "folds": [
+    0.962873,
+    0.961679,
+    0.961978,
+    0.962154,
+    0.962455
+   ],
+   "C": 0.03,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C0.1": {
+   "cv": 0.9623333703555377,
+   "folds": [
+    0.963087,
+    0.961718,
+    0.962068,
+    0.962405,
+    0.962388
+   ],
+   "C": 0.1,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_C1.0": {
+   "cv": 0.9622497250332092,
+   "folds": [
+    0.962857,
+    0.961701,
+    0.961853,
+    0.962484,
+    0.962366
+   ],
+   "C": 1.0,
+   "n": 272,
+   "engine": "cuml"
+  },
+  "lr_best": {
+   "C": 0.1,
+   "cv": 0.9623333703555377
+  },
+  "loso_cdeotte124": {
+   "cv": 0.962178300457509,
+   "folds": [
+    0.962815,
+    0.961683,
+    0.961883,
+    0.962084,
+    0.962436
+   ],
+   "C": 0.1,
+   "n": 149,
+   "engine": "cuml"
+  },
+  "loso_cdeotte tfm": {
+   "cv": 0.9621364671787601,
+   "folds": [
+    0.962799,
+    0.96164,
+    0.961881,
+    0.962077,
+    0.962291
+   ],
+   "C": 0.1,
+   "n": 261,
+   "engine": "cuml"
+  },
+  "loso_forge": {
+   "cv": 0.962213360619569,
+   "folds": [
+    0.962817,
+    0.961772,
+    0.96186,
+    0.962236,
+    0.962385
+   ],
+   "C": 0.1,
+   "n": 266,
+   "engine": "cuml"
+  },
+  "loso_sachith7 live": {
+   "cv": 0.9622292501875729,
+   "folds": [
+    0.96303,
+    0.961848,
+    0.961809,
+    0.962158,
+    0.962314
+   ],
+   "C": 0.1,
+   "n": 270,
+   "engine": "cuml"
+  },
+  "loso_abdullah": {
+   "cv": 0.9621325443092755,
+   "folds": [
+    0.962804,
+    0.961594,
+    0.961842,
+    0.962073,
+    0.962355
+   ],
+   "C": 0.1,
+   "n": 267,
+   "engine": "cuml"
+  },
+  "loso_kratosyan10f": {
+   "cv": 0.9622404473998845,
+   "folds": [
+    0.96284,
+    0.961755,
+    0.962094,
+    0.96206,
+    0.962456
+   ],
+   "C": 0.1,
+   "n": 270,
+   "engine": "cuml"
+  },
+  "loso_hermengardo": {
+   "cv": 0.9622016955134233,
+   "folds": [
+    0.962875,
+    0.961677,
+    0.961832,
+    0.962072,
+    0.962553
+   ],
+   "C": 0.1,
+   "n": 271,
+   "engine": "cuml"
+  },
+  "loso_yekenot": {
+   "cv": 0.9622248326847438,
+   "folds": [
+    0.962825,
+    0.961631,
+    0.962078,
+    0.962134,
+    0.962455
+   ],
+   "C": 0.1,
+   "n": 271,
+   "engine": "cuml"
+  },
+  "loso_sadamtorres": {
+   "cv": 0.9621905152817974,
+   "folds": [
+    0.962849,
+    0.961726,
+    0.961912,
+    0.962091,
+    0.962384
+   ],
+   "C": 0.1,
+   "n": 234,
+   "engine": "cuml"
+  },
+  "loso_orig teacher": {
+   "cv": 0.9622985500999823,
+   "folds": [
+    0.962975,
+    0.961695,
+    0.961857,
+    0.962225,
+    0.962736
+   ],
+   "C": 0.1,
+   "n": 270,
+   "engine": "cuml"
+  },
+  "loso_amanatar v5": {
+   "cv": 0.9622167385096106,
+   "folds": [
+    0.962844,
+    0.961685,
+    0.961895,
+    0.962088,
+    0.962573
+   ],
+   "C": 0.1,
+   "n": 267,
+   "engine": "cuml"
+  },
+  "loso_kagankoral": {
+   "cv": 0.9622647089839559,
+   "folds": [
+    0.962977,
+    0.961709,
+    0.961998,
+    0.962132,
+    0.962505
+   ],
+   "C": 0.1,
+   "n": 267,
+   "engine": "cuml"
+  },
+  "loso_stacklevel": {
+   "cv": 0.9621872140303952,
+   "folds": [
+    0.962849,
+    0.961695,
+    0.961909,
+    0.962098,
+    0.962391
+   ],
+   "C": 0.1,
+   "n": 271,
+   "engine": "cuml"
+  },
+  "loso_ours": {
+   "cv": 0.9623068988529659,
+   "folds": [
+    0.963117,
+    0.961714,
+    0.961934,
+    0.96237,
+    0.9624
+   ],
+   "C": 0.1,
+   "n": 254,
+   "engine": "cuml"
+  },
+  "loso_goodpjw extra": {
+   "cv": 0.9621660050670473,
+   "folds": [
+    0.962842,
+    0.961686,
+    0.961859,
+    0.962076,
+    0.962376
+   ],
+   "C": 0.1,
+   "n": 254,
+   "engine": "cuml"
+  },
+  "loso_golem library": {
+   "cv": 0.9622424178505721,
+   "folds": [
+    0.963009,
+    0.961876,
+    0.961866,
+    0.962095,
+    0.962372
+   ],
+   "C": 0.1,
+   "n": 265,
+   "engine": "cuml"
+  },
+  "loso_kagankoral ablation": {
+   "cv": 0.9621646394027461,
+   "folds": [
+    0.962834,
+    0.961683,
+    0.96185,
+    0.962113,
+    0.962349
+   ],
+   "C": 0.1,
+   "n": 255,
+   "engine": "cuml"
+  },
+  "loso_dmitriy allcat": {
+   "cv": 0.9622414876500166,
+   "folds": [
+    0.962934,
+    0.96169,
+    0.961846,
+    0.96224,
+    0.96249
+   ],
+   "C": 0.1,
+   "n": 271,
+   "engine": "cuml"
+  },
+  "loso_koumeimaki": {
+   "cv": 0.96216581364427,
+   "folds": [
+    0.962887,
+    0.961662,
+    0.961844,
+    0.962082,
+    0.962361
+   ],
+   "C": 0.1,
+   "n": 265,
+   "engine": "cuml"
+  },
+  "loso_m8a tabicl": {
+   "cv": 0.9621899336922777,
+   "folds": [
+    0.962889,
+    0.961725,
+    0.961851,
+    0.962106,
+    0.962389
+   ],
+   "C": 0.1,
+   "n": 270,
+   "engine": "cuml"
+  },
+  "xgb_meta": {
+   "cv": 0.9621064250679866,
+   "folds": [
+    0.962801,
+    0.96161,
+    0.961854,
+    0.962085,
+    0.962292
+   ],
+   "iterations": [
+    295,
+    235,
+    209,
+    358,
+    410
+   ]
+  },
+  "xgb_meta_ctx": {
+   "cv": 0.9620951713844452,
+   "folds": [
+    0.962816,
+    0.961624,
+    0.961835,
+    0.962028,
+    0.962284
+   ],
+   "iterations": [
+    290,
+    247,
+    210,
+    609,
+    409
+   ]
+  },
+  "choice": {
+   "best": "lr+xgb_meta_ctx*0.1",
+   "best_cv": 0.9623369551839773,
+   "lr_cv": 0.9623333703555377,
+   "blends": {
+    "lr": 0.9623333703555377,
+    "lr+xgb_meta*0.1": 0.9623368077752367,
+    "lr+xgb_meta*0.2": 0.9623341406446346,
+    "lr+xgb_meta*0.3": 0.9623257286538064,
+    "lr+xgb_meta*0.4": 0.9623113746480099,
+    "lr+xgb_meta*0.5": 0.9622912865754623,
+    "lr+xgb_meta*0.6": 0.9622655610725295,
+    "lr+xgb_meta*1.0": 0.9621064250679866,
+    "lr+xgb_meta_ctx*0.1": 0.9623369551839773,
+    "lr+xgb_meta_ctx*0.2": 0.9623341918888096,
+    "lr+xgb_meta_ctx*0.3": 0.9623252982722643,
+    "lr+xgb_meta_ctx*0.4": 0.962310307840466,
+    "lr+xgb_meta_ctx*0.5": 0.9622892285064228,
+    "lr+xgb_meta_ctx*0.6": 0.9622620963421935,
+    "lr+xgb_meta_ctx*1.0": 0.9620951713844452
+   }
+  }
+ },
+ "loso": {
+  "cdeotte124": -0.00015506989802871463,
+  "cdeotte tfm": -0.00019690317677756308,
+  "forge": -0.0001200097359687069,
+  "sachith7 live": -0.00010412016796479406,
+  "abdullah": -0.00020082604626214806,
+  "kratosyan10f": -9.292295565321851e-05,
+  "hermengardo": -0.00013167484211440428,
+  "yekenot": -0.00010853767079388454,
+  "sadamtorres": -0.00014285507374023343,
+  "orig teacher": -3.4820255555345625e-05,
+  "amanatar v5": -0.0001166318459270288,
+  "kagankoral": -6.866137158179075e-05,
+  "stacklevel": -0.0001461563251424769,
+  "ours": -2.6471502571734362e-05,
+  "goodpjw extra": -0.00016736528849037313,
+  "golem library": -9.095250496560237e-05,
+  "kagankoral ablation": -0.00016873095279157369,
+  "dmitriy allcat": -9.188270552107358e-05,
+  "koumeimaki": -0.00016755671126766902,
+  "m8a tabicl": -0.00014343666325999926
+ },
+ "dropped": {
+  "c124_nj_01": "test corr 0.871"
+ },
+ "duplicates": {
+  "sa_rmlp_v4aux_k10s2": "c124_sa_rmlp_v4aux_k10s2",
+  "sa_rmlp_v4aux_k10": "c124_sa_rmlp_v4aux_k10",
+  "sa_rmlp_B_k10": "c124_sa_rmlp_B_k10",
+  "sa_rmlp_B": "c124_sa_rmlp_B",
+  "sa_rmlp_v4aux": "c124_sa_rmlp_v4aux",
+  "sa_rmlp_raw_aux_k10": "c124_sa_rmlp_raw_aux_k10",
+  "sa_rmlp_v4ev_e4_k10": "c124_sa_rmlp_v4ev_e4_k10",
+  "sa_lgb_A_auxall_k10": "c124_sa_lgb_A_auxall_k10",
+  "gl_n": "c124_gl_n",
+  "sa_rmlp_ogx_aux_k10": "c124_sa_rmlp_ogx_aux_k10",
+  "sa_cat_ctr_auxall_k10": "c124_sa_cat_ctr_auxall_k10",
+  "sa_cat_ctr_auxev_k10": "c124_sa_cat_ctr_auxev_k10",
+  "gl_j": "c124_gl_j",
+  "gpt_tabpfn_te4": "c124_gp_tabpfn_te4",
+  "sa_lgb_A_auxall": "c124_sa_lgb_A_auxall",
+  "sa_rmlp_raw_aux_s2": "c124_sa_rmlp_raw_aux_s2",
+  "gpt_tabpfn_te": "c124_gp_tabpfn_te",
+  "sa_rmlp_ogx_aux": "c124_sa_rmlp_ogx_aux",
+  "gpt_tabpfn_catfd10": "c124_gp_tabpfn_catfd10",
+  "sa_lgb_B_k10": "c124_sa_lgb_B_k10",
+  "gx_lgb_v3_k": "c124_gp_lgb_v3",
+  "sa_xgb_A_auxev": "c124_sa_xgb_A_auxev",
+  "sa_cat_ctr_auxev": "c124_sa_cat_ctr_auxev",
+  "sa_lgb_A": "c124_sa_lgb_A",
+  "gl_l": "c124_gl_l",
+  "gl_k": "c124_gl_k",
+  "gpt_tabpfn_catfd": "c124_gp_tabpfn_catfd",
+  "sa_xgb_A": "c124_sa_xgb_A",
+  "gpt_tabpfn_catfd_s1": "c124_gp_tabpfn_catfd_s1",
+  "gpt_tabpfn_full_raw": "c124_gp_tabpfn_full_raw",
+  "gpt_tabpfn_full_raw_s1": "c124_gp_tabpfn_full_raw_s1",
+  "gl_m": "c124_gl_m",
+  "sa_xgb_route": "c124_sa_xgb_route",
+  "sa_xgb_te": "c124_sa_xgb_te",
+  "gl_h": "c124_gl_h",
+  "gl_i": "c124_gl_i",
+  "gl_a": "c124_gl_a",
+  "sa_xgb_raw": "c124_sa_xgb_raw",
+  "gl_b": "c124_gl_b",
+  "gl_d": "c124_gl_d",
+  "gl_c": "c124_gl_c",
+  "gpt_tabicl_full_raw": "c124_gp_tabicl_full_raw",
+  "gl_e": "c124_gl_e",
+  "gl_g": "c124_gl_g",
+  "gl_f": "c124_gl_f"
+ },
+ "skipped": {
+  "goodpjw_live": "AssertionError('input not attached: s6e10-tabpfn-route-categories-lb-0-96160')",
+  "denpugovkin": "AssertionError('input not attached: s6e10-numeric-keys-catboost-ctr')",
+  "stacklevel": "AssertionError('input not attached: s6e10-oof')",
+  "m10": "AssertionError('no 10A seed attached')"
+ },
+ "n_members": 272,
+ "sources": {
+  "cdeotte124": 123,
+  "sadamtorres": 38,
+  "ours": 18,
+  "goodpjw extra": 18,
+  "kagankoral ablation": 17,
+  "cdeotte tfm": 11,
+  "golem library": 7,
+  "koumeimaki": 7,
+  "forge": 6,
+  "kagankoral": 5,
+  "amanatar v5": 5,
+  "abdullah": 5,
+  "sachith7 live": 2,
+  "m8a tabicl": 2,
+  "orig teacher": 2,
+  "kratosyan10f": 2,
+  "hermengardo": 1,
+  "yekenot": 1,
+  "stacklevel": 1,
+  "dmitriy allcat": 1
+ },
+ "total_seconds": 1289.5
+}
