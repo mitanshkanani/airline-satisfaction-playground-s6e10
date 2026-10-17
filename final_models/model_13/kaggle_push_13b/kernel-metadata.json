@@ -1,0 +1,18 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-13b-stack",
+  "title": "S6E10 Final Model 13B Stack",
+  "code_file": "Final_Model_13B_Stack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "mitanshkanani/s6e10-final-model-11-megastack",
+    "mitanshkanani/s6e10-final-model-13a-routetransformer"
+  ]
+}
