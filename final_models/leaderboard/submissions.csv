@@ -1,4 +1,6 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57304780,submission_4_rankavg_top3.csv,2026-10-17 09:13:15.707000,Final Model 12 | rank-avg top3 LR stackers | CV 0.962231,SubmissionStatus.COMPLETE,0.96185,
+57304774,submission_0_lr_greedy_C0.003.csv,2026-10-17 09:13:07.850000,Final Model 12 | greedy 10 sources 193 members LR C=0.003 (3-seed CV) | CV 0.962225,SubmissionStatus.COMPLETE,0.96182,
 57302418,submission_best.csv,2026-10-17 07:59:02.537000,"Final Model 11 | megastack 272 members + new public libs, LR C=0.1 + 0.1 XGB-ctx | CV 0.962337",SubmissionStatus.COMPLETE,0.96187,
 57259952,submission_best.csv,2026-10-16 07:29:14.197000,,SubmissionStatus.COMPLETE,0.96179,
 57215510,submission_best.csv,2026-10-15 03:59:08.463000,,SubmissionStatus.COMPLETE,0.96179,
