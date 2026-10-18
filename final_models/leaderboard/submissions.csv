@@ -1,4 +1,7 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57349230,submission_b3_ours50_sam50.csv,2026-10-18 09:46:16.523000,"Final Model 14 | rank blend 50 ours + 50 samanyu 0.96194 | CPU, no CV",SubmissionStatus.COMPLETE,0.96191,
+57349224,submission_b2_ours40_pub40_den20.csv,2026-10-18 09:46:08.410000,"Final Model 14 | rank blend 40 ours + 40 nina 0.96193 + 20 denpugovkin | CPU, no CV",SubmissionStatus.COMPLETE,0.9619,
+57349222,submission_b1_ours50_pub50.csv,2026-10-18 09:46:00.273000,"Final Model 14 | rank blend 50 ours (M11/12/13B) + 50 nina 0.96193 | CPU, no CV",SubmissionStatus.COMPLETE,0.9619,
 57314515,submission_0_lr_all_C0.3.csv,2026-10-17 14:26:15.527000,"Final Model 13 | M11 + 10A + 13A, LR all C=0.3 | CV 0.962249",SubmissionStatus.COMPLETE,0.96186,
 57314510,submission_4_rankavg_top3.csv,2026-10-17 14:26:06.830000,"Final Model 13 | M11 + 10A TabPFN + 13A route-Transformer, rank-avg top3 | CV 0.962322",SubmissionStatus.COMPLETE,0.96186,
 57310655,submission_1_lr_nostack_C0.003.csv,2026-10-17 12:15:40.943000,"Final Model 13B | M11 members + 10A TabPFN-local, LR nostack C=0.003 | CV 0.962222",SubmissionStatus.COMPLETE,0.96186,

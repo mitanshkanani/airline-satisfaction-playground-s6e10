@@ -1,0 +1,35 @@
+[{"stream_name":"stderr","time":9.957547683,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.957606859,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.957618613,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.95762299,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.767864249,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.767937791,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.767946992,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.767951308,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.401444255,"data":"test.csv -\u003e /kaggle/input/competitions/playground-series-s6e10/test.csv\n"}
+,{"stream_name":"stdout","time":15.916655812,"data":"submission_best.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-11-megastack/submission_best.csv\n"}
+,{"stream_name":"stdout","time":15.916706511,"data":"submission_4_rankavg_top3.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-12-robuststack/submission_4_rankavg_top3.csv\n"}
+,{"stream_name":"stdout","time":15.916712373,"data":"submission_2_lr_nostack_C0.003.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-13b-stack/submission_2_lr_nostack_C0.003.csv\n"}
+,{"stream_name":"stdout","time":15.916717292,"data":"0.96193.csv -\u003e /kaggle/input/datasets/nina2025/ps-s6e10-7/0.96193.csv\n"}
+,{"stream_name":"stdout","time":15.916721659,"data":"submission.csv -\u003e /kaggle/input/notebooks/denpugovkin/s6e10-passenger-context-foundation-ensemble/exp042/submission.csv\n"}
+,{"stream_name":"stdout","time":15.916725677,"data":"submission.csv -\u003e /kaggle/input/notebooks/samanyu1808/s6e10-rank-continuation-lb-0-96194/submission.csv\n"}
+,{"stream_name":"stdout","time":17.767847616,"data":"         ours      pub      den      sam\n"}
+,{"stream_name":"stdout","time":17.767884332,"data":"ours  1.00000  0.99952  0.99823  0.99936\n"}
+,{"stream_name":"stdout","time":17.767888094,"data":"pub   0.99952  1.00000  0.99892  0.99996\n"}
+,{"stream_name":"stdout","time":17.767890932,"data":"den   0.99823  0.99892  1.00000  0.99862\n"}
+,{"stream_name":"stdout","time":17.767893542,"data":"sam   0.99936  0.99996  0.99862  1.00000\n"}
+,{"stream_name":"stdout","time":18.700022161,"data":"b1_ours50_pub50 {'ours': 0.5, 'pub': 0.5} corr ours 0.99988 pub 0.99988\n"}
+,{"stream_name":"stdout","time":19.555054769,"data":"b2_ours40_pub40_den20 {'ours': 0.4, 'pub': 0.4, 'den': 0.2} corr ours 0.99976 pub 0.99990\n"}
+,{"stream_name":"stdout","time":20.432884401,"data":"b3_ours50_sam50 {'ours': 0.5, 'sam': 0.5} corr ours 0.99984 pub 0.99990\n"}
+,{"stream_name":"stdout","time":21.247057629,"data":"b4_ours35_pub45_den20 {'ours': 0.35, 'pub': 0.45, 'den': 0.2} corr ours 0.99973 pub 0.99991\n"}
+,{"stream_name":"stdout","time":21.944296292,"data":"b0_ours_only {'ours': 1.0} corr ours 1.00000 pub 0.99952\n"}
+,{"stream_name":"stdout","time":21.944333027,"data":"['__notebook__.ipynb', 'submission_b0_ours_only.csv', 'submission_b1_ours50_pub50.csv', 'submission_b2_ours40_pub40_den20.csv', 'submission_b3_ours50_sam50.csv', 'submission_b4_ours35_pub45_den20.csv']\n"}
+,{"stream_name":"stderr","time":25.483693766000002,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.483778984,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.698335902,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.698365817,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26.772045651,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26.866416399,"data":"[NbConvertApp] Writing 6916 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":30.207882113,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":30.864143863,"data":"[NbConvertApp] Writing 289103 bytes to __results__.html\n"}
+]
