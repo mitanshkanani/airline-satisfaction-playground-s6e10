@@ -5,7 +5,7 @@ data/
 Model */data/
 # Local benchmark artifacts
 research/*.npy
-
+.env
 # Python
 __pycache__/
 *.py[cod]
