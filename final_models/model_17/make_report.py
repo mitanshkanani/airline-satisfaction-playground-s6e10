@@ -50,6 +50,11 @@ S = [p("Final Model 17: rank continuation away from our stack", H1),
           "This is a <b>public-board probe</b>: it pushes rows where our stack and the public file disagree toward the public "
           "file's opinion, which was itself tuned on the public 20%. On the private 80% the effect is unknown and can be "
           "negative (it partly undoes what our stack corrects).",
+          "<b>OOF check (added after submission):</b> the same move on out-of-fold predictions, with the public twin "
+          "(goodpjw stack245 + Dariush stack247, the core of the public path) in place of samanyu: ours 0.962333, twin "
+          "0.962222, twin + 0.5 (twin - ours) <b>0.962099</b>, twin + 0.8 (twin - ours) 0.962002. On 700k labelled rows "
+          "moving away from our stack LOSES 0.00012-0.00022. The public-board gain is very likely noise on the 20% split and "
+          "Model 17 should be expected to drop on the private board.",
           "<b>Final-2 decision unchanged:</b> Model 12 rank-avg (pure stack, best honest CV 0.962231) + Model 15 S2 "
           "(40 ours / 60 samanyu, LB 0.96192). Model 17 files should not be final picks unless the user accepts private risk."])]
 SimpleDocTemplate(str(HERE / "Final_Model_17_Report.pdf"), pagesize=A4, leftMargin=1.8 * cm, rightMargin=1.8 * cm,
