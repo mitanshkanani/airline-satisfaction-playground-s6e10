@@ -1,4 +1,8 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57351763,submission_x4_T080.csv,2026-10-18 11:11:30.440000,"Final Model 17 | continuation sam+T(sam-ours) x4_T080 | public probe, no CV",SubmissionStatus.COMPLETE,0.96195,
+57351667,submission_x3_T050.csv,2026-10-18 11:08:26.310000,"Final Model 17 | continuation sam+T(sam-ours) x3_T050.csv | public probe, no CV",SubmissionStatus.COMPLETE,0.96196,
+57351661,submission_x2_T035.csv,2026-10-18 11:08:14.507000,"Final Model 17 | continuation sam+T(sam-ours) x2_T035.csv | public probe, no CV",SubmissionStatus.COMPLETE,0.96195,
+57351654,submission_x1_T020.csv,2026-10-18 11:08:07.043000,"Final Model 17 | continuation sam+T(sam-ours) x1_T020.csv | public probe, no CV",SubmissionStatus.COMPLETE,0.96195,
 57349604,submission_s3_ours30_sam55_den15.csv,2026-10-18 09:58:15.470000,"Final Model 15 | rank blend sweep s3_ours30_sam55_den15.csv | CPU, no CV",SubmissionStatus.COMPLETE,0.96191,
 57349600,submission_s2_ours40_sam60.csv,2026-10-18 09:58:05.823000,"Final Model 15 | rank blend sweep s2_ours40_sam60.csv | CPU, no CV",SubmissionStatus.COMPLETE,0.96192,
 57349596,submission_s1_ours30_sam70.csv,2026-10-18 09:57:57.440000,"Final Model 15 | rank blend sweep s1_ours30_sam70.csv | CPU, no CV",SubmissionStatus.COMPLETE,0.96192,
