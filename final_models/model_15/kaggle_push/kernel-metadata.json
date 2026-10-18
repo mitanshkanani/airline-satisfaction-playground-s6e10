@@ -1,0 +1,23 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-15-blendsweep",
+  "title": "S6E10 Final Model 15 BlendSweep",
+  "code_file": "Final_Model_15_BlendSweep.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [
+    "nina2025/ps-s6e10-7"
+  ],
+  "kernel_sources": [
+    "mitanshkanani/s6e10-final-model-11-megastack",
+    "mitanshkanani/s6e10-final-model-12-robuststack",
+    "mitanshkanani/s6e10-final-model-13b-stack",
+    "denpugovkin/s6e10-passenger-context-foundation-ensemble",
+    "samanyu1808/s6e10-rank-continuation-lb-0-96194"
+  ]
+}

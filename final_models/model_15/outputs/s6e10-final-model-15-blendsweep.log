@@ -1,0 +1,33 @@
+[{"stream_name":"stderr","time":12.21263673,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.212716517,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.212724402,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.21272937,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.280550742,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.280606425,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.280611424,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.280614782,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.531480378,"data":"test.csv -\u003e /kaggle/input/competitions/playground-series-s6e10/test.csv\n"}
+,{"stream_name":"stdout","time":20.149356156,"data":"submission_best.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-11-megastack/submission_best.csv\n"}
+,{"stream_name":"stdout","time":20.149420681,"data":"submission_4_rankavg_top3.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-12-robuststack/submission_4_rankavg_top3.csv\n"}
+,{"stream_name":"stdout","time":20.1494329,"data":"submission_2_lr_nostack_C0.003.csv -\u003e /kaggle/input/notebooks/mitanshkanani/s6e10-final-model-13b-stack/submission_2_lr_nostack_C0.003.csv\n"}
+,{"stream_name":"stdout","time":20.149439778,"data":"0.96193.csv -\u003e /kaggle/input/datasets/nina2025/ps-s6e10-7/0.96193.csv\n"}
+,{"stream_name":"stdout","time":20.393374284,"data":"submission.csv -\u003e /kaggle/input/notebooks/denpugovkin/s6e10-passenger-context-foundation-ensemble/exp042/submission.csv\n"}
+,{"stream_name":"stdout","time":20.393422912,"data":"submission.csv -\u003e /kaggle/input/notebooks/samanyu1808/s6e10-rank-continuation-lb-0-96194/submission.csv\n"}
+,{"stream_name":"stdout","time":22.504258018,"data":"         ours      pub      den      sam\n"}
+,{"stream_name":"stdout","time":22.504340662,"data":"ours  1.00000  0.99952  0.99823  0.99936\n"}
+,{"stream_name":"stdout","time":22.504347394,"data":"pub   0.99952  1.00000  0.99892  0.99996\n"}
+,{"stream_name":"stdout","time":22.504352703,"data":"den   0.99823  0.99892  1.00000  0.99862\n"}
+,{"stream_name":"stdout","time":22.504359739999998,"data":"sam   0.99936  0.99996  0.99862  1.00000\n"}
+,{"stream_name":"stdout","time":23.441750411,"data":"s1_ours30_sam70 {'ours': 0.3, 'sam': 0.7} corr ours 0.99969 pub 0.99996\n"}
+,{"stream_name":"stdout","time":24.377216166,"data":"s2_ours40_sam60 {'ours': 0.4, 'sam': 0.6} corr ours 0.99977 pub 0.99994\n"}
+,{"stream_name":"stdout","time":25.129544954,"data":"s3_ours30_sam55_den15 {'ours': 0.3, 'sam': 0.55, 'den': 0.15} corr ours 0.99968 pub 0.99997\n"}
+,{"stream_name":"stdout","time":25.129599649,"data":"['__notebook__.ipynb', 'submission_s1_ours30_sam70.csv', 'submission_s2_ours40_sam60.csv', 'submission_s3_ours30_sam55_den15.csv']\n"}
+,{"stream_name":"stderr","time":29.325039783,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":29.325094693,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":29.588901792,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":29.588966647,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":30.733297478,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":30.825357053,"data":"[NbConvertApp] Writing 6555 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":34.562301696,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":35.381503021,"data":"[NbConvertApp] Writing 288270 bytes to __results__.html\n"}
+]
