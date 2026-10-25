@@ -4,7 +4,8 @@ Metric **ROC AUC** (only ranking counts). **Ends 2026-10-31.** 10 submissions/da
 Goal: top 3-5 on the board **and hold it on the private board** (user dropped 245 places on private last month; avoid that).
 Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in `final_models/model_N/`.
 
-## Where we stand (as of 2026-10-18)
+## Where we stand (as of 2026-10-26: public #292/3043, best 0.96196; board flooded with public-recipe files 0.9620-0.9621)
+## Earlier (2026-10-18)
 - **Best public LB 0.96196 = Model 17 (rank #11-12 / 2237).** Board 10-18: #1 0.96309, #3 0.96238 (Prior Labs), #5 0.96200, #10 0.96197.
 - ~95 teams sit at 0.96190-0.96194 by submitting public files unchanged (nina2025 `0.96193.csv`, samanyu1808 rank-continuation 0.96194). No secret.
 - Our own stack: honest nested CV **0.962231** (Model 12), OOF of M11 stack 0.962333 (optimistic). Public LB of pure stack 0.96185-0.96187.
@@ -24,6 +25,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 - **Noise ceiling:** purest cells cap at 96.5% everywhere -> ~3.5% random label flips. The 0.963 teams use something unpublished.
 - Public stacks `goodpjw stack245` and `golem stack247` are already members of our M11 stack; CV-checked blends with them add nothing.
 - Blends with public files: flat at 0.96190-0.96192; continuation past the public file = public-only gain.
+- Model 18 (10-26): GPT-2 generator surrogate (S6E9 2nd-place idea) = weaker copy of the og teacher, +0 in stack; AUC-direct stack weights overfit (-0.00001 and worse); the public 0.96213 recipe (0.9 rank + 0.1 TabPFN prob) loses -0.000011 on OOF -> public-only.
 
 ## What works (measured)
 - `Flight Distance` is a route ID (3,521 values): route profile + value counts + nested target encoding = +0.0016.
@@ -53,7 +55,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 7. RealMLP (pytabkit) rejects NaN: fill numeric NaN with 0.
 8. Windows: `kaggle datasets create/version` from inside the folder with `-p .`; avoid non-ASCII prints; **heredocs break `\n` and triple quotes -> use the Write tool for Python files.**
 9. Submit: `kaggle competitions submit playground-series-s6e10 -f <csv> -m "Final Model N | <what> | CV <x>"`. Check remaining submissions with `kaggle competitions submissions` (date rolls over at UTC).
-10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **18**.
+10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **19**.
 11. Never use other people's Kaggle accounts or keys (rules: one account per person, no private sharing outside the team).
 
 ## User style

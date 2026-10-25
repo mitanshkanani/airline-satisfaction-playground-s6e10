@@ -1,0 +1,17 @@
+{
+  "id": "mitanshkanani/s6e10-final-model-18b-aucdirect",
+  "title": "S6E10 Final Model 18B AucDirect",
+  "code_file": "Final_Model_18B_AucDirect.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e10"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "mitanshkanani/s6e10-final-model-11-megastack"
+  ]
+}

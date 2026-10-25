@@ -1,4 +1,8 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57641974,submission_18a_xgb_llr.csv,2026-10-25 20:20:24.257000,Final Model 18A | GPT-2 generator surrogate LLR + XGB single model | CV 0.960541,SubmissionStatus.COMPLETE,0.96015,
+57552880,submission_x4_T080.csv,2026-10-23 07:08:14.893000,,SubmissionStatus.COMPLETE,0.96195,
+57505177,submission_x5_T110.csv,2026-10-22 01:50:48.747000,,SubmissionStatus.COMPLETE,0.96195,
+57460796,submission_x6_T150.csv,2026-10-21 01:51:46.463000,,SubmissionStatus.COMPLETE,0.96192,
 57351763,submission_x4_T080.csv,2026-10-18 11:11:30.440000,"Final Model 17 | continuation sam+T(sam-ours) x4_T080 | public probe, no CV",SubmissionStatus.COMPLETE,0.96195,
 57351667,submission_x3_T050.csv,2026-10-18 11:08:26.310000,"Final Model 17 | continuation sam+T(sam-ours) x3_T050.csv | public probe, no CV",SubmissionStatus.COMPLETE,0.96196,
 57351661,submission_x2_T035.csv,2026-10-18 11:08:14.507000,"Final Model 17 | continuation sam+T(sam-ours) x2_T035.csv | public probe, no CV",SubmissionStatus.COMPLETE,0.96195,

@@ -38,7 +38,8 @@ def kaggle(*args):
     out = subprocess.run(["kaggle", "competitions", *args], capture_output=True, text=True)
     if out.returncode:
         sys.exit(f"kaggle CLI failed: {out.stderr or out.stdout}")
-    return out.stdout
+    # newer CLI versions print an "outdated version" warning line before the CSV
+    return "\n".join(l for l in out.stdout.splitlines() if not l.startswith("Warning:"))
 
 
 def latest_lb():
