@@ -28,6 +28,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 - Model 18 (10-26): GPT-2 generator surrogate (S6E9 2nd-place idea) = weaker copy of the og teacher, +0 in stack; AUC-direct stack weights overfit (-0.00001 and worse); the public 0.96213 recipe (0.9 rank + 0.1 TabPFN prob) loses -0.000011 on OOF -> public-only.
 - Model 19 (10-26): fold-nested pseudo-labels (soft) +0.00004 single model, +0 in stack; hard PL hurts.
 - Code-tab scan (10-26): top public notebook score is 0.96213 (8 notebooks); all are blends of the same public CSVs (nina h-blend, kirilltym, Secrets-stacking = 0.85 nina + 0.1 TabPFN; its own honest stack is only 0.96213 CV). najiama blend OOFs 01-07 add -0.000014..+0.000001 to our stack. No new OOF libraries.
+- Model 20B (10-26): noise-cleaned LR stack (drop / down-weight / soft-label confidently-wrong rows inside each meta fold) LOSES on all 3 seeds (soft 0.2 -0.000004 .. drop 0.9 -0.0009). LB 0.96184.
 
 ## What works (measured)
 - `Flight Distance` is a route ID (3,521 values): route profile + value counts + nested target encoding = +0.0016.
@@ -57,7 +58,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 7. RealMLP (pytabkit) rejects NaN: fill numeric NaN with 0.
 8. Windows: `kaggle datasets create/version` from inside the folder with `-p .`; avoid non-ASCII prints; **heredocs break `\n` and triple quotes -> use the Write tool for Python files.**
 9. Submit: `kaggle competitions submit playground-series-s6e10 -f <csv> -m "Final Model N | <what> | CV <x>"`. Check remaining submissions with `kaggle competitions submissions` (date rolls over at UTC).
-10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **20**.
+10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **21**.
 11. Never use other people's Kaggle accounts or keys (rules: one account per person, no private sharing outside the team).
 
 ## User style
