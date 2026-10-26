@@ -1,4 +1,5 @@
 ref,fileName,date,description,status,publicScore,privateScore
+57647907,submission_19a_soft_pl.csv,2026-10-26 00:43:10.003000,Final Model 19A | fold-nested soft pseudo-label XGB single model | CV 0.960623,SubmissionStatus.COMPLETE,0.96028,
 57641974,submission_18a_xgb_llr.csv,2026-10-25 20:20:24.257000,Final Model 18A | GPT-2 generator surrogate LLR + XGB single model | CV 0.960541,SubmissionStatus.COMPLETE,0.96015,
 57552880,submission_x4_T080.csv,2026-10-23 07:08:14.893000,,SubmissionStatus.COMPLETE,0.96195,
 57505177,submission_x5_T110.csv,2026-10-22 01:50:48.747000,,SubmissionStatus.COMPLETE,0.96195,

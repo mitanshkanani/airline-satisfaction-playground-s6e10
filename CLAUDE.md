@@ -26,6 +26,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 - Public stacks `goodpjw stack245` and `golem stack247` are already members of our M11 stack; CV-checked blends with them add nothing.
 - Blends with public files: flat at 0.96190-0.96192; continuation past the public file = public-only gain.
 - Model 18 (10-26): GPT-2 generator surrogate (S6E9 2nd-place idea) = weaker copy of the og teacher, +0 in stack; AUC-direct stack weights overfit (-0.00001 and worse); the public 0.96213 recipe (0.9 rank + 0.1 TabPFN prob) loses -0.000011 on OOF -> public-only.
+- Model 19 (10-26): fold-nested pseudo-labels (soft) +0.00004 single model, +0 in stack; hard PL hurts.
 
 ## What works (measured)
 - `Flight Distance` is a route ID (3,521 values): route profile + value counts + nested target encoding = +0.0016.
@@ -55,7 +56,7 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 7. RealMLP (pytabkit) rejects NaN: fill numeric NaN with 0.
 8. Windows: `kaggle datasets create/version` from inside the folder with `-p .`; avoid non-ASCII prints; **heredocs break `\n` and triple quotes -> use the Write tool for Python files.**
 9. Submit: `kaggle competitions submit playground-series-s6e10 -f <csv> -m "Final Model N | <what> | CV <x>"`. Check remaining submissions with `kaggle competitions submissions` (date rolls over at UTC).
-10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **19**.
+10. Name models "Final Model N / NA / NB" (never "best submission"). Next model number: **20**.
 11. Never use other people's Kaggle accounts or keys (rules: one account per person, no private sharing outside the team).
 
 ## User style
