@@ -11,8 +11,11 @@ Full model-by-model history: `final_models/HISTORY.md`. Every model has a PDF in
 - Our own stack: honest nested CV **0.962231** (Model 12), OOF of M11 stack 0.962333 (optimistic). Public LB of pure stack 0.96185-0.96187.
 
 ## Final 2 submissions (tick on Kaggle Submissions tab before 2026-10-31; no CLI for this)
-1. **Model 12 rank-avg** `submission_4_rankavg_top3.csv` (LB 0.96185, CV 0.962231): pure own stack, safest for private.
-2. **Model 15 S2** 40 ours + 60 samanyu (LB 0.96192): hedge in case public files are genuinely better.
+**User decision 2026-10-26: "Go for top 3" = both picks are honest own stacks, no public-file hedge.**
+1. **Model 12 rank-avg** `submission_4_rankavg_top3.csv` (submitted 2026-10-17 09:13, ref 57304780, LB 0.96185, CV 0.962231).
+2. **Model 13B LR nostack C=0.003** `submission_1_lr_nostack_C0.003.csv` (submitted 2026-10-17 12:15, ref 57310655, LB 0.96186, CV 0.962222): M11 members + 10A TabPFN-local, no stack-of-stack columns.
+- Why: top 3 is only possible if the public-file crowd (155 teams at exactly 0.96213) and the probing teams (#1-3: 178/150/133 submissions) fall on private; then the best honest CV wins. Past Playgrounds (S3-S6, 40 comps): 34% of private top-3 places came from public rank > 50. Cost accepted: no safety net if public files are right.
+- Old hedge (no longer picked): Model 15 S2 40 ours + 60 samanyu (LB 0.96192).
 - **Do NOT pick Model 17** (public-board probe). OOF check: same move with the public twin LOSES on 700k rows (T0.5 0.962099 vs twin 0.962222 vs ours 0.962333) -> expect it to drop on private.
 
 ## What is exhausted (do not repeat)
